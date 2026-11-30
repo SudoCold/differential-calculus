@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-trig-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "trig",
+    "title": "Trigonometric rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\sin x+\\cos x",
+    "answer": "f'(x)=\\cos x-\\sin x",
+    "note": "Use radians. The cosine derivative has a minus sign.",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use radians. The cosine derivative has a minus sign.",
+        "math": "f'=\\cos x+(-\\sin x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\cos x-\\sin x"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "trig",
+    "title": "Trigonometric rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\tan(3x)+\\sec x",
+    "answer": "f'(x)=3\\sec^2(3x)+\\sec x\\tan x",
+    "note": "Include the inner factor 3; work wherever both original terms are defined.",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=3x,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Include the inner factor 3; work wherever both original terms are defined.",
+        "math": "f'=\\sec^2(3x)(3)+\\sec x\\tan x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=3\\sec^2(3x)+\\sec x\\tan x"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "trig",
+    "title": "Trigonometric rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\csc(x^2)\\cot(x^2)",
+    "answer": "f'(x)=-2x\\csc(x^2)\\left(\\cot^2(x^2)+\\csc^2(x^2)\\right)",
+    "note": "Use product and chain rules. Both differentiated factors are negative; exclude sin(x²) = 0.",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=\\csc(x^2),\\quad v=\\cot(x^2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use product and chain rules. Both differentiated factors are negative; exclude sin(x²) = 0.",
+        "math": "f'=[-2x\\csc(x^2)\\cot(x^2)]\\cot(x^2)+\\csc(x^2)[-2x\\csc^2(x^2)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=-2x\\csc(x^2)\\left(\\cot^2(x^2)+\\csc^2(x^2)\\right)"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "trig",
+    "title": "Trigonometric rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\sin(2x)",
+    "answer": "f'(x)=2\\cos(2x)",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "note": "Differentiate sine to cosine and multiply by the inner coefficient.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=2x,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate sine to cosine and multiply by the inner coefficient.",
+        "math": "f'=\\cos(u)u'=\\cos(2x)(2)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; all real x are allowed.",
+        "math": "f'(x)=2\\cos(2x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "trig",
+    "title": "Trigonometric rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\cot(2x+1)",
+    "answer": "f'(x)=-2\\csc^2(2x+1)",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "note": "Cotangent contributes a negative cosecant squared.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=2x+1,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Cotangent contributes a negative cosecant squared.",
+        "math": "f'=(-\\csc^2u)u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude sin(2x + 1) = 0.",
+        "math": "f'(x)=-2\\csc^2(2x+1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "trig",
+    "title": "Trigonometric rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\tan(2x)\\sec(2x)",
+    "answer": "f'(x)=2\\sec(2x)[\\sec^2(2x)+\\tan^2(2x)]",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "note": "Apply the product rule and factor out the common secant term.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=\\tan(2x),\\quad v=\\sec(2x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the product rule and factor out the common secant term.",
+        "math": "f'=[2\\sec^2(2x)]\\sec(2x)+\\tan(2x)[2\\sec(2x)\\tan(2x)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude cos(2x) = 0.",
+        "math": "f'(x)=2\\sec(2x)[\\sec^2(2x)+\\tan^2(2x)]"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "trig",
+    "title": "Trigonometric rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\sin(3x)",
+    "answer": "f'(x)=3\\cos(3x)",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "note": "Differentiate sine to cosine and multiply by the inner coefficient.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=3x,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate sine to cosine and multiply by the inner coefficient.",
+        "math": "f'=\\cos(u)u'=\\cos(3x)(3)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; all real x are allowed.",
+        "math": "f'(x)=3\\cos(3x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "trig",
+    "title": "Trigonometric rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\cot(3x+2)",
+    "answer": "f'(x)=-3\\csc^2(3x+2)",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "note": "Cotangent contributes a negative cosecant squared.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=3x+2,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Cotangent contributes a negative cosecant squared.",
+        "math": "f'=(-\\csc^2u)u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude sin(3x + 2) = 0.",
+        "math": "f'(x)=-3\\csc^2(3x+2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-trig-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "trig",
+    "title": "Trigonometric rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\tan(3x)\\sec(3x)",
+    "answer": "f'(x)=3\\sec(3x)[\\sec^2(3x)+\\tan^2(3x)]",
+    "hint": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+    "note": "Apply the product rule and factor out the common secant term.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six basic trig derivatives. Angles are in radians. Use the chain rule for a nontrivial argument.",
+        "math": "u=\\tan(3x),\\quad v=\\sec(3x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the product rule and factor out the common secant term.",
+        "math": "f'=[3\\sec^2(3x)]\\sec(3x)+\\tan(3x)[3\\sec(3x)\\tan(3x)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude cos(3x) = 0.",
+        "math": "f'(x)=3\\sec(3x)[\\sec^2(3x)+\\tan^2(3x)]"
+      }
+    ]
+  }
+]

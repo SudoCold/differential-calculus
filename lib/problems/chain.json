@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-chain-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "chain",
+    "title": "Chain rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(2x+1)^4",
+    "answer": "f'(x)=8(2x+1)^3",
+    "note": "Differentiate the fourth power, then multiply by 2.",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=2x+1,\\quad f=u^4,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the fourth power, then multiply by 2.",
+        "math": "f'=4u^3u'=4(2x+1)^3(2)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=8(2x+1)^3"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "chain",
+    "title": "Chain rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\sqrt{1+3x^2}",
+    "answer": "f'(x)=\\frac{3x}{\\sqrt{1+3x^2}}",
+    "note": "The outer derivative is 1/(2√u); the inner derivative is 6x.",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=1+3x^2,\\quad f=u^{1/2},\\quad u'=6x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The outer derivative is 1/(2√u); the inner derivative is 6x.",
+        "math": "f'=\\frac12u^{-1/2}(6x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac{3x}{\\sqrt{1+3x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "chain",
+    "title": "Chain rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\sin^3(e^{2x})",
+    "answer": "f'(x)=6e^{2x}\\sin^2(e^{2x})\\cos(e^{2x})",
+    "note": "Work through three layers: the cube, the sine, and the exponential.",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=e^{2x},\\ v=\\sin u,\\ f=v^3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Work through three layers: the cube, the sine, and the exponential.",
+        "math": "f'=3v^2(\\cos u)(2e^{2x})"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=6e^{2x}\\sin^2(e^{2x})\\cos(e^{2x})"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "chain",
+    "title": "Chain rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(2x+1)^{5}",
+    "answer": "f'(x)=10(2x+1)^{4}",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "note": "Multiply the outer power derivative by the inner linear derivative.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=2x+1,\\quad f=u^{5},\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Multiply the outer power derivative by the inner linear derivative.",
+        "math": "f'=5u^{4}u'=5(2x+1)^{4}(2)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for all real x.",
+        "math": "f'(x)=10(2x+1)^{4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "chain",
+    "title": "Chain rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\cos(2x^2+1)",
+    "answer": "f'(x)=-4x\\sin(2x^2+1)",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "note": "Cosine contributes a negative sine, then multiply by the derivative of its argument.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=2x^2+1,\\quad u'=4x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Cosine contributes a negative sine, then multiply by the derivative of its argument.",
+        "math": "f'=(-\\sin u)u'=-\\sin(2x^2+1)(4x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; all real x are allowed.",
+        "math": "f'(x)=-4x\\sin(2x^2+1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "chain",
+    "title": "Chain rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\ln(1+e^{2x^2})",
+    "answer": "f'(x)=\\frac{4xe^{2x^2}}{1+e^{2x^2}}",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "note": "Move from the logarithm to the exponential to the quadratic.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=1+e^{2x^2},\\quad f=\\ln u"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Move from the logarithm to the exponential to the quadratic.",
+        "math": "u'=4xe^{2x^2},\\quad f'=u'/u"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The logarithm’s argument is always positive.",
+        "math": "f'(x)=\\frac{4xe^{2x^2}}{1+e^{2x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "chain",
+    "title": "Chain rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(3x+2)^{6}",
+    "answer": "f'(x)=18(3x+2)^{5}",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "note": "Multiply the outer power derivative by the inner linear derivative.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=3x+2,\\quad f=u^{6},\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Multiply the outer power derivative by the inner linear derivative.",
+        "math": "f'=6u^{5}u'=6(3x+2)^{5}(3)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for all real x.",
+        "math": "f'(x)=18(3x+2)^{5}"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "chain",
+    "title": "Chain rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\cos(3x^2+2)",
+    "answer": "f'(x)=-6x\\sin(3x^2+2)",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "note": "Cosine contributes a negative sine, then multiply by the derivative of its argument.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=3x^2+2,\\quad u'=6x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Cosine contributes a negative sine, then multiply by the derivative of its argument.",
+        "math": "f'=(-\\sin u)u'=-\\sin(3x^2+2)(6x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; all real x are allowed.",
+        "math": "f'(x)=-6x\\sin(3x^2+2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-chain-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "chain",
+    "title": "Chain rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\ln(1+e^{3x^2})",
+    "answer": "f'(x)=\\frac{6xe^{3x^2}}{1+e^{3x^2}}",
+    "hint": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+    "note": "Move from the logarithm to the exponential to the quadratic.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate the outside, keep the inside, and multiply by the derivative of the inside.",
+        "math": "u=1+e^{3x^2},\\quad f=\\ln u"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Move from the logarithm to the exponential to the quadratic.",
+        "math": "u'=6xe^{3x^2},\\quad f'=u'/u"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The logarithm’s argument is always positive.",
+        "math": "f'(x)=\\frac{6xe^{3x^2}}{1+e^{3x^2}}"
+      }
+    ]
+  }
+]

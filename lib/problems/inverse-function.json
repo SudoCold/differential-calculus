@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-inverse-function-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-function",
+    "title": "Inverse function rule",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=3x+2.\\quad\\text{Find }(f^{-1})'(8).",
+    "answer": "(f^{-1})'(8)=\\frac13",
+    "note": "f(2) = 8 and f′(2) = 3, so take the reciprocal.",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "3b+2=8\\Rightarrow b=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "f(2) = 8 and f′(2) = 3, so take the reciprocal.",
+        "math": "f'(b)=3\\Rightarrow(f^{-1})'(8)=1/3"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "(f^{-1})'(8)=\\frac13"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-function",
+    "title": "Inverse function rule",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=x^3+x.\\quad\\text{Find }(f^{-1})'(2).",
+    "answer": "(f^{-1})'(2)=\\frac14",
+    "note": "f(1) = 2 and f′(1) = 4. The function is strictly increasing.",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(1)=1^3+1=2,\\quad f'=3x^2+1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "f(1) = 2 and f′(1) = 4. The function is strictly increasing.",
+        "math": "f'(1)=4\\Rightarrow(f^{-1})'(2)=1/4"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "(f^{-1})'(2)=\\frac14"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-function",
+    "title": "Inverse function rule",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=e^x+x.\\quad\\text{Find }(f^{-1})'(1).",
+    "answer": "(f^{-1})'(1)=\\frac12",
+    "note": "f(0) = 1 and f′(0) = 2. The function is strictly increasing.",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(0)=e^0+0=1,\\quad f'=e^x+1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "f(0) = 1 and f′(0) = 2. The function is strictly increasing.",
+        "math": "f'(0)=2\\Rightarrow(f^{-1})'(1)=1/2"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "(f^{-1})'(1)=\\frac12"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-function",
+    "title": "Inverse function rule · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=2x+1.\\quad\\text{Find }(f^{-1})'(3).",
+    "answer": "(f^{-1})'(3)=\\frac1{2}",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "note": "Locate the original input, then take the reciprocal of its nonzero slope.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(1)=3\\Rightarrow f^{-1}(3)=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Locate the original input, then take the reciprocal of its nonzero slope.",
+        "math": "f'(x)=2\\Rightarrow(f^{-1})'(3)=\\frac1{f'(1)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "This linear function is one-to-one.",
+        "math": "(f^{-1})'(3)=\\frac1{2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-function",
+    "title": "Inverse function rule · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=x^3+2x.\\quad\\text{Find }(f^{-1})'(3).",
+    "answer": "(f^{-1})'(3)=\\frac1{5}",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "note": "Use the preimage 1, rather than evaluating the derivative at the output.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(1)=1+2=3,\\quad f'=3x^2+2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the preimage 1, rather than evaluating the derivative at the output.",
+        "math": "f'(1)=3+2=5\\Rightarrow(f^{-1})'(3)=\\frac1{f'(1)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "f′ > 0 everywhere, so the inverse exists.",
+        "math": "(f^{-1})'(3)=\\frac1{5}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-function",
+    "title": "Inverse function rule · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=e^{2x}+1x.\\quad\\text{Find }(f^{-1})'(1).",
+    "answer": "(f^{-1})'(1)=\\frac1{3}",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "note": "There is no need to solve for the whole inverse: only its value at 1 matters.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(0)=1,\\quad f'=2e^{2x}+1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "There is no need to solve for the whole inverse: only its value at 1 matters.",
+        "math": "f'(0)=2+1=3\\Rightarrow(f^{-1})'(1)=\\frac1{f'(0)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The original derivative is positive everywhere.",
+        "math": "(f^{-1})'(1)=\\frac1{3}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-function",
+    "title": "Inverse function rule · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=3x+2.\\quad\\text{Find }(f^{-1})'(5).",
+    "answer": "(f^{-1})'(5)=\\frac1{3}",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "note": "Locate the original input, then take the reciprocal of its nonzero slope.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(1)=5\\Rightarrow f^{-1}(5)=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Locate the original input, then take the reciprocal of its nonzero slope.",
+        "math": "f'(x)=3\\Rightarrow(f^{-1})'(5)=\\frac1{f'(1)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "This linear function is one-to-one.",
+        "math": "(f^{-1})'(5)=\\frac1{3}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-function",
+    "title": "Inverse function rule · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=x^3+3x.\\quad\\text{Find }(f^{-1})'(4).",
+    "answer": "(f^{-1})'(4)=\\frac1{6}",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "note": "Use the preimage 1, rather than evaluating the derivative at the output.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(1)=1+3=4,\\quad f'=3x^2+3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the preimage 1, rather than evaluating the derivative at the output.",
+        "math": "f'(1)=3+3=6\\Rightarrow(f^{-1})'(4)=\\frac1{f'(1)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "f′ > 0 everywhere, so the inverse exists.",
+        "math": "(f^{-1})'(4)=\\frac1{6}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-function-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-function",
+    "title": "Inverse function rule · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=e^{3x}+2x.\\quad\\text{Find }(f^{-1})'(1).",
+    "answer": "(f^{-1})'(1)=\\frac1{5}",
+    "hint": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+    "note": "There is no need to solve for the whole inverse: only its value at 1 matters.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "An inverse slope is the reciprocal of the original slope at the corresponding point, provided that slope is nonzero.",
+        "math": "f(0)=1,\\quad f'=3e^{3x}+2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "There is no need to solve for the whole inverse: only its value at 1 matters.",
+        "math": "f'(0)=3+2=5\\Rightarrow(f^{-1})'(1)=\\frac1{f'(0)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The original derivative is positive everywhere.",
+        "math": "(f^{-1})'(1)=\\frac1{5}"
+      }
+    ]
+  }
+]

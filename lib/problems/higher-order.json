@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-higher-order-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "higher-order",
+    "title": "Higher derivatives",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=x^4.\\quad\\text{Find }f''(x).",
+    "answer": "f''(x)=12x^2",
+    "note": "Differentiate twice: 4x³, then 12x².",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=4x^3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate twice: 4x³, then 12x².",
+        "math": "f''=4(3)x^{3-1}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f''(x)=12x^2"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "higher-order",
+    "title": "Higher derivatives",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=xe^x.\\quad\\text{Find }f''(x).",
+    "answer": "f''(x)=(x+2)e^x",
+    "note": "f′ = (x + 1)eˣ. Use the product rule again.",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=e^x+xe^x=(x+1)e^x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "f′ = (x + 1)eˣ. Use the product rule again.",
+        "math": "f''=e^x+(x+1)e^x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f''(x)=(x+2)e^x"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "higher-order",
+    "title": "Higher derivatives",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=\\ln x.\\quad\\text{Find }f^{(4)}(x).",
+    "answer": "f^{(4)}(x)=-\\frac6{x^4}\\quad(x>0)",
+    "note": "Successive derivatives: 1/x, −1/x², 2/x³, −6/x⁴.",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=x^{-1},\\quad f''=-x^{-2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Successive derivatives: 1/x, −1/x², 2/x³, −6/x⁴.",
+        "math": "f'''=2x^{-3},\\quad f^{(4)}=2(-3)x^{-4}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f^{(4)}(x)=-\\frac6{x^4}\\quad(x>0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "higher-order",
+    "title": "Higher derivatives · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=x^{5}.\\quad\\text{Find }f''(x).",
+    "answer": "f''(x)=20x^{3}",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "note": "Apply the power rule a second time.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'(x)=5x^{4}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the power rule a second time.",
+        "math": "f''=5(4)x^{3}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f''(x)=20x^{3}"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "higher-order",
+    "title": "Higher derivatives · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=e^{2x}\\sin x.\\quad\\text{Find }f''(x).",
+    "answer": "f''(x)=e^{2x}[3\\sin x+4\\cos x]",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "note": "Apply the product rule to the first derivative, then collect sine and cosine terms.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=e^{2x}(2\\sin x+\\cos x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the product rule to the first derivative, then collect sine and cosine terms.",
+        "math": "f''=2e^{2x}(2\\sin x+\\cos x)+e^{2x}(2\\cos x-\\sin x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f''(x)=e^{2x}[3\\sin x+4\\cos x]"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "higher-order",
+    "title": "Higher derivatives · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=xe^{2x}.\\quad\\text{Find }f'''(x).",
+    "answer": "f'''(x)=e^{2x}(8x+12)",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "note": "Use the product rule at each stage, preserving the inner factor 2.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=e^{2x}(1+2x),\\quad f''=e^{2x}(4x+4)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the product rule at each stage, preserving the inner factor 2.",
+        "math": "f'''=2e^{2x}(4x+4)+4e^{2x}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'''(x)=e^{2x}(8x+12)"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "higher-order",
+    "title": "Higher derivatives · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=x^{6}.\\quad\\text{Find }f''(x).",
+    "answer": "f''(x)=30x^{4}",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "note": "Apply the power rule a second time.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'(x)=6x^{5}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the power rule a second time.",
+        "math": "f''=6(5)x^{4}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f''(x)=30x^{4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "higher-order",
+    "title": "Higher derivatives · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=e^{3x}\\sin x.\\quad\\text{Find }f''(x).",
+    "answer": "f''(x)=e^{3x}[8\\sin x+6\\cos x]",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "note": "Apply the product rule to the first derivative, then collect sine and cosine terms.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=e^{3x}(3\\sin x+\\cos x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the product rule to the first derivative, then collect sine and cosine terms.",
+        "math": "f''=3e^{3x}(3\\sin x+\\cos x)+e^{3x}(3\\cos x-\\sin x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f''(x)=e^{3x}[8\\sin x+6\\cos x]"
+      }
+    ]
+  },
+  {
+    "id": "diff-higher-order-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "higher-order",
+    "title": "Higher derivatives · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=xe^{3x}.\\quad\\text{Find }f'''(x).",
+    "answer": "f'''(x)=e^{3x}(27x+27)",
+    "hint": "Differentiate again. The second derivative describes how the slope itself changes.",
+    "note": "Use the product rule at each stage, preserving the inner factor 3.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate again. The second derivative describes how the slope itself changes.",
+        "math": "f'=e^{3x}(1+3x),\\quad f''=e^{3x}(9x+6)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the product rule at each stage, preserving the inner factor 3.",
+        "math": "f'''=3e^{3x}(9x+6)+9e^{3x}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'''(x)=e^{3x}(27x+27)"
+      }
+    ]
+  }
+]

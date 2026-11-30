@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-inverse-hyperbolic-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arsinh}x",
+    "answer": "f'(x)=\\frac1{\\sqrt{1+x^2}}",
+    "note": "This derivative is defined on all real x.",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=x,\\quad u'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "This derivative is defined on all real x.",
+        "math": "f'=\\frac{u'}{\\sqrt{1+u^2}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac1{\\sqrt{1+x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{artanh}(2x)",
+    "answer": "f'(x)=\\frac2{1-4x^2}",
+    "note": "Use the chain rule with inner derivative 2; |x| < 1/2.",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=2x,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the chain rule with inner derivative 2; |x| < 1/2.",
+        "math": "f'=\\frac{u'}{1-u^2}=\\frac2{1-(2x)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac2{1-4x^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arcosh}(x^2)",
+    "answer": "f'(x)=\\frac{2x}{\\sqrt{x^4-1}}\\quad(|x|>1)",
+    "note": "Multiply by the inner derivative 2x. The derivative is not finite at ±1.",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=x^2,\\quad u'=2x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Multiply by the inner derivative 2x. The derivative is not finite at ±1.",
+        "math": "f'=\\frac{u'}{\\sqrt{u^2-1}}=\\frac{2x}{\\sqrt{(x^2)^2-1}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac{2x}{\\sqrt{x^4-1}}\\quad(|x|>1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arsinh}(2x)",
+    "answer": "f'(x)=\\frac{2}{\\sqrt{1+4x^2}}",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "note": "Use the inverse hyperbolic sine rule and multiply by the inner derivative.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=2x,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the inverse hyperbolic sine rule and multiply by the inner derivative.",
+        "math": "f'=\\frac{u'}{\\sqrt{1+u^2}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=\\frac{2}{\\sqrt{1+4x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arcosh}(2x+1)",
+    "answer": "f'(x)=\\frac{2}{\\sqrt{(2x+1)^2-1}}",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "note": "Differentiate the argument and keep its entire square in the radical.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=2x+1,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the argument and keep its entire square in the radical.",
+        "math": "f'=\\frac{u'}{\\sqrt{u^2-1}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "For a finite real derivative, require 2x + 1 > 1.",
+        "math": "f'(x)=\\frac{2}{\\sqrt{(2x+1)^2-1}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{artanh}(\\sin(2x))",
+    "answer": "f'(x)=2\\sec(2x)",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "note": "Use 1 − sin² = cos², then cancel one cosine.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=\\sin(2x),\\quad u'=2\\cos(2x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use 1 − sin² = cos², then cancel one cosine.",
+        "math": "f'=\\frac{2\\cos(2x)}{1-\\sin^2(2x)}=\\frac{2\\cos(2x)}{\\cos^2(2x)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude cos(2x) = 0; at those points the original function is undefined.",
+        "math": "f'(x)=2\\sec(2x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arsinh}(3x)",
+    "answer": "f'(x)=\\frac{3}{\\sqrt{1+9x^2}}",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "note": "Use the inverse hyperbolic sine rule and multiply by the inner derivative.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=3x,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the inverse hyperbolic sine rule and multiply by the inner derivative.",
+        "math": "f'=\\frac{u'}{\\sqrt{1+u^2}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=\\frac{3}{\\sqrt{1+9x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arcosh}(3x+2)",
+    "answer": "f'(x)=\\frac{3}{\\sqrt{(3x+2)^2-1}}",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "note": "Differentiate the argument and keep its entire square in the radical.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=3x+2,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the argument and keep its entire square in the radical.",
+        "math": "f'=\\frac{u'}{\\sqrt{u^2-1}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "For a finite real derivative, require 3x + 2 > 1.",
+        "math": "f'(x)=\\frac{3}{\\sqrt{(3x+2)^2-1}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-hyperbolic",
+    "title": "Inverse hyperbolic rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{artanh}(\\sin(3x))",
+    "answer": "f'(x)=3\\sec(3x)",
+    "hint": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+    "note": "Use 1 − sin² = cos², then cancel one cosine.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Real derivative domains: arsinh on ℝ; arcosh for x > 1; artanh for |x| < 1; arcoth for |x| > 1; arsech for 0 < x < 1; arcsch for x ≠ 0.",
+        "math": "u=\\sin(3x),\\quad u'=3\\cos(3x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use 1 − sin² = cos², then cancel one cosine.",
+        "math": "f'=\\frac{3\\cos(3x)}{1-\\sin^2(3x)}=\\frac{3\\cos(3x)}{\\cos^2(3x)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude cos(3x) = 0; at those points the original function is undefined.",
+        "math": "f'(x)=3\\sec(3x)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-power-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "power",
+    "title": "Power rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^4",
+    "answer": "f'(x)=4x^3",
+    "note": "Multiply by 4 and reduce the exponent to 3.",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "n=4"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Multiply by 4 and reduce the exponent to 3.",
+        "math": "f'(x)=4x^{4-1}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=4x^3"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "power",
+    "title": "Power rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3\\sqrt{x}+\\frac2{x^2}",
+    "answer": "f'(x)=\\frac3{2\\sqrt{x}}-\\frac4{x^3}",
+    "note": "Rewrite as 3x^(1/2) + 2x^(−2), then differentiate each power; x > 0.",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "f(x)=3x^{1/2}+2x^{-2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Rewrite as 3x^(1/2) + 2x^(−2), then differentiate each power; x > 0.",
+        "math": "f'(x)=3(1/2)x^{-1/2}+2(-2)x^{-3}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac3{2\\sqrt{x}}-\\frac4{x^3}"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "power",
+    "title": "Power rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(x^{2/3}+x^{-1/2})^3",
+    "answer": "f'(x)=3(x^{2/3}+x^{-1/2})^2\\left(\\frac23x^{-1/3}-\\frac12x^{-3/2}\\right)",
+    "note": "Use the chain rule outside and the power rule inside; x > 0.",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "u=x^{2/3}+x^{-1/2},\\quad f=u^3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the chain rule outside and the power rule inside; x > 0.",
+        "math": "u'=\\frac23x^{-1/3}-\\frac12x^{-3/2},\\quad f'=3u^2u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=3(x^{2/3}+x^{-1/2})^2\\left(\\frac23x^{-1/3}-\\frac12x^{-3/2}\\right)"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "power",
+    "title": "Power rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^{5}",
+    "answer": "f'(x)=5x^{4}",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "note": "Use the exponent as a coefficient and lower it by one.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "m=5"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the exponent as a coefficient and lower it by one.",
+        "math": "f'=5x^{5-1}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The derivative exists for every real x.",
+        "math": "f'(x)=5x^{4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "power",
+    "title": "Power rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{2}{x^{5}}+1\\sqrt{x}",
+    "answer": "f'(x)=-10x^{-6}+\\frac{1}{2\\sqrt{x}}",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "note": "Rewrite the reciprocal and radical as powers before differentiating.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "f=2x^{-5}+1x^{1/2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Rewrite the reciprocal and radical as powers before differentiating.",
+        "math": "f'=2(-5)x^{-5-1}+1(1/2)x^{-1/2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The real derivative requires x > 0.",
+        "math": "f'(x)=-10x^{-6}+\\frac{1}{2\\sqrt{x}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "power",
+    "title": "Power rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\left(x^{2}+\\frac{1}x\\right)^{5}",
+    "answer": "f'(x)=5\\left(x^{2}+\\frac{1}x\\right)^{4}\\left(2x^{1}-\\frac{1}{x^2}\\right)",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "note": "Use the chain rule outside and differentiate both powers inside.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "u=x^{2}+1x^{-1},\\quad f=u^{5}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the chain rule outside and differentiate both powers inside.",
+        "math": "u'=2x^{1}-1x^{-2},\\quad f'=5u^{4}u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = 0.",
+        "math": "f'(x)=5\\left(x^{2}+\\frac{1}x\\right)^{4}\\left(2x^{1}-\\frac{1}{x^2}\\right)"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "power",
+    "title": "Power rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^{6}",
+    "answer": "f'(x)=6x^{5}",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "note": "Use the exponent as a coefficient and lower it by one.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "m=6"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the exponent as a coefficient and lower it by one.",
+        "math": "f'=6x^{6-1}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The derivative exists for every real x.",
+        "math": "f'(x)=6x^{5}"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "power",
+    "title": "Power rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{3}{x^{6}}+2\\sqrt{x}",
+    "answer": "f'(x)=-18x^{-7}+\\frac{2}{2\\sqrt{x}}",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "note": "Rewrite the reciprocal and radical as powers before differentiating.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "f=3x^{-6}+2x^{1/2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Rewrite the reciprocal and radical as powers before differentiating.",
+        "math": "f'=3(-6)x^{-6-1}+2(1/2)x^{-1/2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The real derivative requires x > 0.",
+        "math": "f'(x)=-18x^{-7}+\\frac{2}{2\\sqrt{x}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-power-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "power",
+    "title": "Power rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\left(x^{3}+\\frac{2}x\\right)^{6}",
+    "answer": "f'(x)=6\\left(x^{3}+\\frac{2}x\\right)^{5}\\left(3x^{2}-\\frac{2}{x^2}\\right)",
+    "hint": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+    "note": "Use the chain rule outside and differentiate both powers inside.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bring the exponent down, then subtract one. This works for real powers wherever the function is differentiable.",
+        "math": "u=x^{3}+2x^{-1},\\quad f=u^{6}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the chain rule outside and differentiate both powers inside.",
+        "math": "u'=3x^{2}-2x^{-2},\\quad f'=6u^{5}u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = 0.",
+        "math": "f'(x)=6\\left(x^{3}+\\frac{2}x\\right)^{5}\\left(3x^{2}-\\frac{2}{x^2}\\right)"
+      }
+    ]
+  }
+]

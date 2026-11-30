@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-constant-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "constant",
+    "title": "Constant rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=7",
+    "answer": "f'(x)=0",
+    "note": "A horizontal line has zero slope.",
+    "hint": "A fixed value has no rate of change.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "f(x)=7\\quad\\text{(independent of }x\\text{)}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "A horizontal line has zero slope.",
+        "math": "\\frac{d}{dx}7=0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=0"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "constant",
+    "title": "Constant rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\pi^2+e^3-\\sqrt7",
+    "answer": "f'(x)=0",
+    "note": "Every term is constant with respect to x.",
+    "hint": "A fixed value has no rate of change.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "\\pi^2,\\ e^3,\\ \\sqrt7\\text{ are constants}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Every term is constant with respect to x.",
+        "math": "f'(x)=0+0-0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=0"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "constant",
+    "title": "Constant rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(\\ln5)x^3+e^2",
+    "answer": "f'(x)=3(\\ln5)x^2",
+    "note": "ln(5) is a constant coefficient, and e² has derivative zero.",
+    "hint": "A fixed value has no rate of change.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "c=\\ln5,\\quad k=e^2,\\quad f=cx^3+k"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "ln(5) is a constant coefficient, and e² has derivative zero.",
+        "math": "f'=c(3x^2)+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=3(\\ln5)x^2"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "constant",
+    "title": "Constant rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2+\\sqrt{5}",
+    "answer": "f'(x)=0",
+    "hint": "A fixed value has no rate of change.",
+    "note": "Both quantities are constants, so both derivatives vanish.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "2\\text{ and }\\sqrt{5}\\text{ do not depend on }x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Both quantities are constants, so both derivatives vanish.",
+        "math": "f'=0+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined and differentiable for all real x.",
+        "math": "f'(x)=0"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "constant",
+    "title": "Constant rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(\\ln 2)^{5}+e^{1}",
+    "answer": "f'(x)=0",
+    "hint": "A fixed value has no rate of change.",
+    "note": "Complicated-looking constants still do not change with x.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "C=(\\ln 2)^{5},\\quad K=e^{1}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Complicated-looking constants still do not change with x.",
+        "math": "f'=C'+K'=0+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined and differentiable for all real x.",
+        "math": "f'(x)=0"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "constant",
+    "title": "Constant rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(\\ln 2)x^{5}+\\pi^{2}",
+    "answer": "f'(x)=5(\\ln 2)x^{4}",
+    "hint": "A fixed value has no rate of change.",
+    "note": "Keep the logarithm as a constant coefficient; the final constant contributes zero.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "C=\\ln 2,\\quad K=\\pi^{2},\\quad f=Cx^{5}+K"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the logarithm as a constant coefficient; the final constant contributes zero.",
+        "math": "f'=C(5x^{4})+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined and differentiable for all real x.",
+        "math": "f'(x)=5(\\ln 2)x^{4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "constant",
+    "title": "Constant rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3+\\sqrt{6}",
+    "answer": "f'(x)=0",
+    "hint": "A fixed value has no rate of change.",
+    "note": "Both quantities are constants, so both derivatives vanish.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "3\\text{ and }\\sqrt{6}\\text{ do not depend on }x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Both quantities are constants, so both derivatives vanish.",
+        "math": "f'=0+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined and differentiable for all real x.",
+        "math": "f'(x)=0"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "constant",
+    "title": "Constant rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(\\ln 3)^{6}+e^{2}",
+    "answer": "f'(x)=0",
+    "hint": "A fixed value has no rate of change.",
+    "note": "Complicated-looking constants still do not change with x.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "C=(\\ln 3)^{6},\\quad K=e^{2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Complicated-looking constants still do not change with x.",
+        "math": "f'=C'+K'=0+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined and differentiable for all real x.",
+        "math": "f'(x)=0"
+      }
+    ]
+  },
+  {
+    "id": "diff-constant-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "constant",
+    "title": "Constant rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(\\ln 3)x^{6}+\\pi^{3}",
+    "answer": "f'(x)=6(\\ln 3)x^{5}",
+    "hint": "A fixed value has no rate of change.",
+    "note": "Keep the logarithm as a constant coefficient; the final constant contributes zero.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "A fixed value has no rate of change.",
+        "math": "C=\\ln 3,\\quad K=\\pi^{3},\\quad f=Cx^{6}+K"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the logarithm as a constant coefficient; the final constant contributes zero.",
+        "math": "f'=C(6x^{5})+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined and differentiable for all real x.",
+        "math": "f'(x)=6(\\ln 3)x^{5}"
+      }
+    ]
+  }
+]

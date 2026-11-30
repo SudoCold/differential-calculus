@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-definition-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "definition",
+    "title": "Limit definition",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=2x+1.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=2",
+    "note": "The difference quotient [2(x+h)+1−(2x+1)]/h equals 2 for h ≠ 0; its limit is 2.",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{2(x+h)+1-(2x+1)}h"
+      },
+      {
+        "title": "Simplify before taking the limit",
+        "explanation": "The difference quotient [2(x+h)+1−(2x+1)]/h equals 2 for h ≠ 0; its limit is 2.",
+        "math": "f'=\\lim_{h\\to0}\\frac{2h}h=\\lim_{h\\to0}2"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "definition",
+    "title": "Limit definition",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=x^2.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=2x",
+    "note": "Expand (x+h)² − x² = 2xh + h², divide by h to get 2x + h, then let h approach zero.",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{(x+h)^2-x^2}h"
+      },
+      {
+        "title": "Simplify before taking the limit",
+        "explanation": "Expand (x+h)² − x² = 2xh + h², divide by h to get 2x + h, then let h approach zero.",
+        "math": "f'=\\lim_{h\\to0}\\frac{2xh+h^2}h=\\lim_{h\\to0}(2x+h)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2x"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "definition",
+    "title": "Limit definition",
+    "prompt": "Find the requested derivative. Show the rule or definition you use.",
+    "math": "f(x)=\\frac1x.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=-\\frac1{x^2}\\quad(x\\ne0)",
+    "note": "Combine [1/(x+h)−1/x]/h as −1/[x(x+h)], then take the limit.",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{1/(x+h)-1/x}h"
+      },
+      {
+        "title": "Simplify before taking the limit",
+        "explanation": "Combine [1/(x+h)−1/x]/h as −1/[x(x+h)], then take the limit.",
+        "math": "f'=\\lim_{h\\to0}\\frac{-h}{hx(x+h)}=\\lim_{h\\to0}\\frac{-1}{x(x+h)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=-\\frac1{x^2}\\quad(x\\ne0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "definition",
+    "title": "Limit definition · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=2x+1.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=2",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "note": "Cancel h only while h is nonzero, then take the limit.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{2(x+h)+1-(2x+1)}h"
+      },
+      {
+        "title": "Simplify the quotient",
+        "explanation": "Cancel h only while h is nonzero, then take the limit.",
+        "math": "f'=\\lim_{h\\to0}\\frac{2h}h=\\lim_{h\\to0}2"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The result holds for every real x.",
+        "math": "f'(x)=2"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "definition",
+    "title": "Limit definition · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=2x^2+1.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=4x",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "note": "Expand the square, cancel constants, then factor and cancel h.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{2(x+h)^2+1-(2x^2+1)}h"
+      },
+      {
+        "title": "Simplify the quotient",
+        "explanation": "Expand the square, cancel constants, then factor and cancel h.",
+        "math": "f'=\\lim_{h\\to0}\\frac{4xh+2h^2}h=\\lim_{h\\to0}(4x+2h)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The limit exists for every real x.",
+        "math": "f'(x)=4x"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "definition",
+    "title": "Limit definition · practice 2",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=\\frac1{2x+1}.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=-\\frac{2}{(2x+1)^2}",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "note": "Combine the fractions before canceling h; the remaining denominator tends to a square.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{\\frac1{2(x+h)+1}-\\frac1{2x+1}}h"
+      },
+      {
+        "title": "Simplify the quotient",
+        "explanation": "Combine the fractions before canceling h; the remaining denominator tends to a square.",
+        "math": "f'=\\lim_{h\\to0}\\frac{-2h}{h[2(x+h)+1](2x+1)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = −1/2.",
+        "math": "f'(x)=-\\frac{2}{(2x+1)^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "definition",
+    "title": "Limit definition · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=3x+2.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=3",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "note": "Cancel h only while h is nonzero, then take the limit.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{3(x+h)+2-(3x+2)}h"
+      },
+      {
+        "title": "Simplify the quotient",
+        "explanation": "Cancel h only while h is nonzero, then take the limit.",
+        "math": "f'=\\lim_{h\\to0}\\frac{3h}h=\\lim_{h\\to0}3"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The result holds for every real x.",
+        "math": "f'(x)=3"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "definition",
+    "title": "Limit definition · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=3x^2+2.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=6x",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "note": "Expand the square, cancel constants, then factor and cancel h.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{3(x+h)^2+2-(3x^2+2)}h"
+      },
+      {
+        "title": "Simplify the quotient",
+        "explanation": "Expand the square, cancel constants, then factor and cancel h.",
+        "math": "f'=\\lim_{h\\to0}\\frac{6xh+3h^2}h=\\lim_{h\\to0}(6x+3h)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The limit exists for every real x.",
+        "math": "f'(x)=6x"
+      }
+    ]
+  },
+  {
+    "id": "diff-definition-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "definition",
+    "title": "Limit definition · practice 3",
+    "prompt": "Find the requested derivative and show your work.",
+    "math": "f(x)=\\frac1{3x+2}.\\quad\\text{Use the limit definition.}",
+    "answer": "f'(x)=-\\frac{3}{(3x+2)^2}",
+    "hint": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+    "note": "Combine the fractions before canceling h; the remaining denominator tends to a square.",
+    "steps": [
+      {
+        "title": "Form the difference quotient",
+        "explanation": "A derivative is the limiting slope of secant lines, if the two-sided limit exists.",
+        "math": "\\frac{f(x+h)-f(x)}h=\\frac{\\frac1{3(x+h)+2}-\\frac1{3x+2}}h"
+      },
+      {
+        "title": "Simplify the quotient",
+        "explanation": "Combine the fractions before canceling h; the remaining denominator tends to a square.",
+        "math": "f'=\\lim_{h\\to0}\\frac{-3h}{h[3(x+h)+2](3x+2)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = −2/3.",
+        "math": "f'(x)=-\\frac{3}{(3x+2)^2}"
+      }
+    ]
+  }
+]

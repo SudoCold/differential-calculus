@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-product-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "product",
+    "title": "Product rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^2(x+3)",
+    "answer": "f'(x)=3x^2+6x",
+    "note": "Use 2x(x + 3) + x², then expand.",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=x^2,\\quad v=x+3,\\quad u'=2x,\\ v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use 2x(x + 3) + x², then expand.",
+        "math": "f'=2x(x+3)+x^2(1)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=3x^2+6x"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "product",
+    "title": "Product rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^2\\sin x",
+    "answer": "f'(x)=2x\\sin x+x^2\\cos x",
+    "note": "Set u = x² and v = sin x, then apply u′v + uv′.",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=x^2,\\quad v=\\sin x,\\quad u'=2x,\\ v'=\\cos x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Set u = x² and v = sin x, then apply u′v + uv′.",
+        "math": "f'=(2x)\\sin x+x^2\\cos x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2x\\sin x+x^2\\cos x"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "product",
+    "title": "Product rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{x^2}\\ln(1+x^2)",
+    "answer": "f'(x)=2xe^{x^2}\\left(\\ln(1+x^2)+\\frac1{1+x^2}\\right)",
+    "note": "Both factors need the chain rule. Factor out 2x exp(x²).",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=e^{x^2},\\quad v=\\ln(1+x^2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Both factors need the chain rule. Factor out 2x exp(x²).",
+        "math": "f'=(2xe^{x^2})\\ln(1+x^2)+e^{x^2}\\frac{2x}{1+x^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2xe^{x^2}\\left(\\ln(1+x^2)+\\frac1{1+x^2}\\right)"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "product",
+    "title": "Product rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(x+2)(x+1)",
+    "answer": "f'(x)=2x+3",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "note": "Differentiate one factor at a time, then collect the x terms.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=x+2,\\quad v=x+1,\\quad u'=v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate one factor at a time, then collect the x terms.",
+        "math": "f'=1(x+1)+(x+2)1"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for every real x.",
+        "math": "f'(x)=2x+3"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "product",
+    "title": "Product rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^{5}e^{2x}",
+    "answer": "f'(x)=x^{4}e^{2x}(5+2x)",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "note": "Factor out the common exponential and the lower power of x.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=x^{5},\\quad v=e^{2x},\\quad u'=5x^{4},\\quad v'=2e^{2x}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Factor out the common exponential and the lower power of x.",
+        "math": "f'=5x^{4}e^{2x}+x^{5}(2e^{2x})"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for every real x.",
+        "math": "f'(x)=x^{4}e^{2x}(5+2x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "product",
+    "title": "Product rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\ln x\\,\\sin(2x^2)",
+    "answer": "f'(x)=\\frac{\\sin(2x^2)}x+4x\\ln x\\cos(2x^2)",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "note": "The sine factor needs its inner derivative as well as the product rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=\\ln x,\\quad v=\\sin(2x^2),\\quad u'=1/x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The sine factor needs its inner derivative as well as the product rule.",
+        "math": "v'=4x\\cos(2x^2),\\quad f'=(1/x)v+uv'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The logarithm requires x > 0.",
+        "math": "f'(x)=\\frac{\\sin(2x^2)}x+4x\\ln x\\cos(2x^2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "product",
+    "title": "Product rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=(x+3)(x+2)",
+    "answer": "f'(x)=2x+5",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "note": "Differentiate one factor at a time, then collect the x terms.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=x+3,\\quad v=x+2,\\quad u'=v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate one factor at a time, then collect the x terms.",
+        "math": "f'=1(x+2)+(x+3)1"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for every real x.",
+        "math": "f'(x)=2x+5"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "product",
+    "title": "Product rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x^{6}e^{3x}",
+    "answer": "f'(x)=x^{5}e^{3x}(6+3x)",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "note": "Factor out the common exponential and the lower power of x.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=x^{6},\\quad v=e^{3x},\\quad u'=6x^{5},\\quad v'=3e^{3x}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Factor out the common exponential and the lower power of x.",
+        "math": "f'=6x^{5}e^{3x}+x^{6}(3e^{3x})"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for every real x.",
+        "math": "f'(x)=x^{5}e^{3x}(6+3x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-product-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "product",
+    "title": "Product rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\ln x\\,\\sin(3x^2)",
+    "answer": "f'(x)=\\frac{\\sin(3x^2)}x+6x\\ln x\\cos(3x^2)",
+    "hint": "Differentiate one factor at a time, keeping the other unchanged.",
+    "note": "The sine factor needs its inner derivative as well as the product rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate one factor at a time, keeping the other unchanged.",
+        "math": "u=\\ln x,\\quad v=\\sin(3x^2),\\quad u'=1/x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The sine factor needs its inner derivative as well as the product rule.",
+        "math": "v'=6x\\cos(3x^2),\\quad f'=(1/x)v+uv'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The logarithm requires x > 0.",
+        "math": "f'(x)=\\frac{\\sin(3x^2)}x+6x\\ln x\\cos(3x^2)"
+      }
+    ]
+  }
+]

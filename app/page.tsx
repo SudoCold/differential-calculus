@@ -3,14 +3,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight, ArrowUpRight, BookOpen, ChartNoAxesCombined, Check,
-  CheckCheck, ChevronDown, Clock3, GraduationCap, Lightbulb, LoaderCircle,
-  Search, Shuffle, Sparkles, Sprout, TrendingUp, X,
+  CheckCheck, ChevronDown, Clock3, GraduationCap, Lightbulb,
+  Search, Shuffle, Sprout, TrendingUp, X,
 } from "lucide-react";
 import { CurvePlot } from "@/components/curve-plot";
 import { MathText } from "@/components/math";
-import { difficulties, difficultyInfo, problems, rules, topics, type Difficulty, type Solution, type Topic } from "@/lib/content";
+import { difficulties, difficultyInfo, problems, rules, topics, workedSolution, type Difficulty, type Solution, type Topic } from "@/lib/content";
 
-type Result = { solution: Solution; source: "ai" | "reference"; message?: string };
+type Result = { solution: Solution };
 type Modal = "rules" | "progress" | null;
 const storageKey = "calculus-lab-progress-v1";
 
@@ -50,16 +50,12 @@ export default function Home() {
   const [hintOpen, setHintOpen] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
   const [visible, setVisible] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState("");
   const [completed, setCompleted] = useState<string[]>([]);
   const [storageReady, setStorageReady] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [modal, setModal] = useState<Modal>(null);
   const [search, setSearch] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
-  const controller = useRef<AbortController | null>(null);
-  const cache = useRef(new Map<string, Result>());
   const candidates = useMemo(() => problems.filter(p => p.topic === topic && p.difficulty === difficulty && (topic !== "differentiation" || rule === "all" || p.rule === rule)), [topic, difficulty, rule]);
   const problem = candidates[index % candidates.length];
   const activeTopic = topics.find(t => t.id === topic)!;
@@ -74,7 +70,6 @@ export default function Home() {
       if (Array.isArray(data)) setCompleted([...new Set(data.filter((id): id is string => typeof id === "string" && problems.some(p => p.id === id)))]);
     } catch { setStorageError(true); }
     setStorageReady(true);
-    return () => controller.current?.abort();
   }, []);
   useEffect(() => {
     if (!storageReady) return;
@@ -82,8 +77,7 @@ export default function Home() {
     catch { setStorageError(true); }
   }, [completed, storageReady]);
   useEffect(() => {
-    controller.current?.abort();
-    setLoading(false); setVisible(false); setResult(null); setError(""); setHintOpen(false);
+    setVisible(false); setResult(null); setHintOpen(false);
   }, [problem.id]);
   useEffect(() => {
     const el = dialog.current;
@@ -94,32 +88,11 @@ export default function Home() {
   function selectTopic(next: Topic) { setTopic(next); setIndex(0); setRule("all"); }
   function practiceScroll() { document.getElementById("practice")?.scrollIntoView({ behavior: "smooth", block: "start" }); }
   function record(id: string) { setCompleted(prev => prev.includes(id) ? prev : [...prev, id]); }
-  async function showSolution() {
+  function showSolution() {
     if (result) { setVisible(v => !v); return; }
-    const stored = cache.current.get(problem.id);
-    if (stored) { setResult(stored); setVisible(true); record(problem.id); return; }
-    controller.current?.abort();
-    const abort = new AbortController();
-    controller.current = abort;
-    const timer = setTimeout(() => abort.abort("timeout"), 55000);
-    setLoading(true); setError("");
-    try {
-      const response = await fetch("/api/solution", {
-        method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ problemId: problem.id }), signal: abort.signal,
-      });
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.error ?? "We couldn’t load this solution. Please try again.");
-      if (controller.current !== abort || abort.signal.aborted) return;
-      cache.current.set(problem.id, data);
-      setResult(data); setVisible(true); record(problem.id);
-    } catch (cause) {
-      if (controller.current !== abort) return;
-      if (!abort.signal.aborted || abort.signal.reason === "timeout") setError(cause instanceof Error && !abort.signal.aborted ? cause.message : "That took longer than expected. Please try again.");
-    } finally {
-      clearTimeout(timer);
-      if (controller.current === abort) setLoading(false);
-    }
+    setResult({ solution: workedSolution(problem) });
+    setVisible(true);
+    record(problem.id);
   }
   function practiceRule(id: string) { setTopic("differentiation"); setRule(id); setIndex(0); setModal(null); setTimeout(practiceScroll, 30); }
 
@@ -142,7 +115,7 @@ export default function Home() {
           <span className="eyebrow hero-eyebrow"><span className="tiny-dot" /> DIFFERENTIAL CALCULUS, MADE CLEAR</span>
           <h1>A little practice.<br />A lot of <em>understanding.</em></h1>
           <p>Big concepts start with small steps. Explore derivatives,<br className="desktop-break" /> work through problems, and make that <i>“aha”</i> moment yours.</p>
-          <div className="hero-actions"><button className="button primary" onClick={practiceScroll}>Let’s practice <ArrowUpRight size={17} aria-hidden="true" /></button><span className="hero-aside"><Sparkles size={15} aria-hidden="true" /> A little help from AI. A lot of learning.</span></div>
+          <div className="hero-actions"><button className="button primary" onClick={practiceScroll}>Let’s practice <ArrowUpRight size={17} aria-hidden="true" /></button><span className="hero-aside"><BookOpen size={15} aria-hidden="true" /> A little guidance. A lot of learning.</span></div>
         </div>
         <HeroGraph />
       </section>
@@ -179,19 +152,16 @@ export default function Home() {
                   <div className="problem-equation"><MathText value={problem.math} block /></div>
                   <div className="problem-meta"><span><Clock3 size={13} aria-hidden="true"/>{difficultyInfo[difficulty].time}</span><span className="meta-dot">·</span><span>{difficultyInfo[difficulty].label} difficulty</span><span className="problem-meta-note">Take a breath. You’ve got this.</span></div>
                 </div>
-                <div className="problem-actions"><button className="button primary solution-button" onClick={showSolution} disabled={loading} aria-expanded={visible} aria-controls="solution-panel">{loading ? <LoaderCircle className="spin" size={16} aria-hidden="true"/> : <Sparkles size={16} aria-hidden="true"/>}{loading ? "Working through the steps…" : visible ? "Hide solution" : "Show solution"}{!loading && <ArrowRight size={15} aria-hidden="true"/>}</button><button className="button text-button" onClick={() => setIndex(i => i + 1)} disabled={candidates.length < 2}><Shuffle size={15} aria-hidden="true"/> Next problem</button></div>
-                {loading && <p className="loading-note" role="status">Your AI tutor is putting together a step-by-step explanation.</p>}
-                {error && <p className="error-note" role="alert">{error}</p>}
+                <div className="problem-actions"><button className="button primary solution-button" onClick={showSolution} aria-expanded={visible} aria-controls="solution-panel"><BookOpen size={16} aria-hidden="true"/>{visible ? "Hide solution" : "Show solution"}<ArrowRight size={15} aria-hidden="true"/></button><button className="button text-button" onClick={() => setIndex(i => i + 1)} disabled={candidates.length < 2}><Shuffle size={15} aria-hidden="true"/> Next problem</button></div>
               </article>
 
               {visible && result && <section className="solution-card" id="solution-panel" aria-labelledby="solution-title">
-                <div className="solution-heading"><span className="solution-spark"><Sparkles size={18} aria-hidden="true"/></span><div><span className="eyebrow muted-eyebrow">LET’S CONNECT THE DOTS</span><h3 id="solution-title">The how, not just the answer.</h3></div><span className="source-badge">{result.source === "ai" ? "AI explanation" : "Worked solution"}</span></div>
-                {result.message && <p className="reference-note">{result.message}</p>}
+                <div className="solution-heading"><span className="solution-spark"><BookOpen size={18} aria-hidden="true"/></span><div><span className="eyebrow muted-eyebrow">LET’S CONNECT THE DOTS</span><h3 id="solution-title">The how, not just the answer.</h3></div><span className="source-badge">Worked solution</span></div>
                 <div className="solution-steps">{result.solution.steps.map((step, i) => <div className="solution-step" key={i}><span className="step-number">{String(i + 1).padStart(2, "0")}</span><div><h4>{step.title}</h4><p>{step.explanation}</p>{step.math && <MathText value={step.math} block />}</div></div>)}</div>
                 <div className="final-answer"><span><Check size={14} aria-hidden="true"/> THE ANSWER</span><MathText value={result.solution.answer} block /></div>
                 {topic === "curve-sketching" && <CurvePlot problemId={problem.id}/>}
                 <div className="takeaway"><Lightbulb size={18} aria-hidden="true"/><p><strong>Take this with you.</strong> {result.solution.takeaway}</p></div>
-                <p className="ai-footnote">{result.source === "ai" ? "AI can make mistakes. Compare each step with the rulebook." : "This explanation comes from the built-in practice library."}</p>
+                <p className="solution-footnote">Written step by step. Revisit the rulebook whenever you need a refresher.</p>
               </section>}
               <p className="practice-footnote"><GraduationCap size={15} aria-hidden="true"/> Understanding beats memorizing. Try it yourself before peeking.</p>
             </div>

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-quotient-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "quotient",
+    "title": "Quotient rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{x}{x+1}",
+    "answer": "f'(x)=\\frac1{(x+1)^2}",
+    "note": "The numerator is (x + 1) − x = 1; exclude x = −1.",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=x,\\ v=x+1,\\ u'=1,\\ v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The numerator is (x + 1) − x = 1; exclude x = −1.",
+        "math": "f'=\\frac{1(x+1)-x(1)}{(x+1)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac1{(x+1)^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "quotient",
+    "title": "Quotient rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{\\sin x}x",
+    "answer": "f'(x)=\\frac{x\\cos x-\\sin x}{x^2}",
+    "note": "Set u = sin x and v = x; x ≠ 0.",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=\\sin x,\\ v=x,\\ u'=\\cos x,\\ v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Set u = sin x and v = x; x ≠ 0.",
+        "math": "f'=\\frac{(\\cos x)x-(\\sin x)(1)}{x^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac{x\\cos x-\\sin x}{x^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "quotient",
+    "title": "Quotient rule",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{\\ln x}{1+x^2}",
+    "answer": "f'(x)=\\frac{(1+x^2)/x-2x\\ln x}{(1+x^2)^2}",
+    "note": "Retain the quotient-rule subtraction order; x > 0.",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=\\ln x,\\ v=1+x^2,\\ u'=1/x,\\ v'=2x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Retain the quotient-rule subtraction order; x > 0.",
+        "math": "f'=\\frac{(1/x)(1+x^2)-(\\ln x)(2x)}{(1+x^2)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac{(1+x^2)/x-2x\\ln x}{(1+x^2)^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "quotient",
+    "title": "Quotient rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{2x+1}{x+3}",
+    "answer": "f'(x)=\\frac{5}{(x+3)^2}",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "note": "The x terms in the numerator cancel.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=2x+1,\\quad v=x+3,\\quad u'=2,\\ v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The x terms in the numerator cancel.",
+        "math": "f'=\\frac{2(x+3)-(2x+1)}{(x+3)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = −3.",
+        "math": "f'(x)=\\frac{5}{(x+3)^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "quotient",
+    "title": "Quotient rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{x^{5}}{e^{2x}}",
+    "answer": "f'(x)=x^{4}(5-2x)e^{-2x}",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "note": "Cancel one exponential factor and factor the numerator.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=x^{5},\\quad v=e^{2x}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Cancel one exponential factor and factor the numerator.",
+        "math": "f'=\\frac{5x^{4}e^{2x}-x^{5}(2e^{2x})}{e^{4x}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The denominator never vanishes; all real x are allowed.",
+        "math": "f'(x)=x^{4}(5-2x)e^{-2x}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "quotient",
+    "title": "Quotient rule · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{\\ln(1+x^2)}{x+2}",
+    "answer": "f'(x)=\\frac{2x(x+2)/(1+x^2)-\\ln(1+x^2)}{(x+2)^2}",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "note": "Use the chain rule in the numerator and keep the quotient subtraction in order.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=\\ln(1+x^2),\\quad v=x+2,\\quad u'=\\frac{2x}{1+x^2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the chain rule in the numerator and keep the quotient subtraction in order.",
+        "math": "f'=\\frac{u'v-uv'}{v^2}=\\frac{\\frac{2x}{1+x^2}(x+2)-\\ln(1+x^2)}{(x+2)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = −2.",
+        "math": "f'(x)=\\frac{2x(x+2)/(1+x^2)-\\ln(1+x^2)}{(x+2)^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "quotient",
+    "title": "Quotient rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{3x+2}{x+4}",
+    "answer": "f'(x)=\\frac{10}{(x+4)^2}",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "note": "The x terms in the numerator cancel.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=3x+2,\\quad v=x+4,\\quad u'=3,\\ v'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The x terms in the numerator cancel.",
+        "math": "f'=\\frac{3(x+4)-(3x+2)}{(x+4)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = −4.",
+        "math": "f'(x)=\\frac{10}{(x+4)^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "quotient",
+    "title": "Quotient rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{x^{6}}{e^{3x}}",
+    "answer": "f'(x)=x^{5}(6-3x)e^{-3x}",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "note": "Cancel one exponential factor and factor the numerator.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=x^{6},\\quad v=e^{3x}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Cancel one exponential factor and factor the numerator.",
+        "math": "f'=\\frac{6x^{5}e^{3x}-x^{6}(3e^{3x})}{e^{6x}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The denominator never vanishes; all real x are allowed.",
+        "math": "f'(x)=x^{5}(6-3x)e^{-3x}"
+      }
+    ]
+  },
+  {
+    "id": "diff-quotient-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "quotient",
+    "title": "Quotient rule · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\frac{\\ln(1+x^2)}{x+3}",
+    "answer": "f'(x)=\\frac{2x(x+3)/(1+x^2)-\\ln(1+x^2)}{(x+3)^2}",
+    "hint": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+    "note": "Use the chain rule in the numerator and keep the quotient subtraction in order.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Bottom times derivative of top, minus top times derivative of bottom, over bottom squared. Requires v ≠ 0.",
+        "math": "u=\\ln(1+x^2),\\quad v=x+3,\\quad u'=\\frac{2x}{1+x^2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the chain rule in the numerator and keep the quotient subtraction in order.",
+        "math": "f'=\\frac{u'v-uv'}{v^2}=\\frac{\\frac{2x}{1+x^2}(x+3)-\\ln(1+x^2)}{(x+3)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude x = −3.",
+        "math": "f'(x)=\\frac{2x(x+3)/(1+x^2)-\\ln(1+x^2)}{(x+3)^2}"
+      }
+    ]
+  }
+]

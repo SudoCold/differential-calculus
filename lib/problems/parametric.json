@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-parametric-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "parametric",
+    "title": "Parametric differentiation",
+    "prompt": "Find dy/dx for the parametric curve.",
+    "math": "x=t^2,\\quad y=t^3\\quad(t\\ne0)",
+    "answer": "\\frac{dy}{dx}=\\frac{3t}2",
+    "note": "Divide 3t² by 2t.",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=2t,\\quad dy/dt=3t^2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Divide 3t² by 2t.",
+        "math": "\\frac{dy}{dx}=\\frac{3t^2}{2t}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "\\frac{dy}{dx}=\\frac{3t}2"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "parametric",
+    "title": "Parametric differentiation",
+    "prompt": "Find dy/dx for the parametric curve.",
+    "math": "x=\\cos t,\\quad y=\\sin t\\quad(\\sin t\\ne0)",
+    "answer": "\\frac{dy}{dx}=-\\cot t",
+    "note": "Divide cos t by −sin t.",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=-\\sin t,\\quad dy/dt=\\cos t"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Divide cos t by −sin t.",
+        "math": "\\frac{dy}{dx}=\\frac{\\cos t}{-\\sin t}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "\\frac{dy}{dx}=-\\cot t"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "parametric",
+    "title": "Parametric differentiation",
+    "prompt": "Find dy/dx for the parametric curve.",
+    "math": "x=t-\\sin t,\\quad y=1-\\cos t\\quad(t\\notin2\\pi\\mathbb Z)",
+    "answer": "\\frac{dy}{dx}=\\frac{\\sin t}{1-\\cos t}=\\cot(t/2)",
+    "note": "Differentiate the coordinates and use the half-angle identity.",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=1-\\cos t,\\quad dy/dt=\\sin t"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the coordinates and use the half-angle identity.",
+        "math": "\\frac{dy}{dx}=\\frac{2\\sin(t/2)\\cos(t/2)}{2\\sin^2(t/2)}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "\\frac{dy}{dx}=\\frac{\\sin t}{1-\\cos t}=\\cot(t/2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "parametric",
+    "title": "Parametric differentiation · practice 2",
+    "prompt": "Find dy/dx for this parametric curve.",
+    "math": "x=2t,\\quad y=t^{5}",
+    "answer": "\\frac{dy}{dx}=\\frac{5}{2}t^{4}",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "note": "Divide the y rate by the x rate; both are with respect to t.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=2,\\quad dy/dt=5t^{4}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Divide the y rate by the x rate; both are with respect to t.",
+        "math": "\\frac{dy}{dx}=\\frac{5t^{4}}{2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The constant dx/dt is nonzero for all t.",
+        "math": "\\frac{dy}{dx}=\\frac{5}{2}t^{4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "parametric",
+    "title": "Parametric differentiation · practice 2",
+    "prompt": "Find dy/dx for this parametric curve.",
+    "math": "x=t^2+2,\\quad y=e^{1t}\\quad(t\\ne0)",
+    "answer": "\\frac{dy}{dx}=\\frac{1e^{1t}}{2t}",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "note": "Differentiate each coordinate separately before dividing.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=2t,\\quad dy/dt=1e^{1t}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate each coordinate separately before dividing.",
+        "math": "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{1e^{1t}}{2t}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude t = 0 because dx/dt vanishes there.",
+        "math": "\\frac{dy}{dx}=\\frac{1e^{1t}}{2t}"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "parametric",
+    "title": "Parametric differentiation · practice 2",
+    "prompt": "Find dy/dx for this parametric curve.",
+    "math": "x=e^{2t},\\quad y=t\\sin(1t)",
+    "answer": "\\frac{dy}{dx}=\\frac{\\sin(1t)+1t\\cos(1t)}{2e^{2t}}",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "note": "The y coordinate needs the product rule, while x needs the exponential chain rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=2e^{2t},\\quad dy/dt=\\sin(1t)+1t\\cos(1t)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The y coordinate needs the product rule, while x needs the exponential chain rule.",
+        "math": "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "dx/dt is never zero, so all real t are allowed.",
+        "math": "\\frac{dy}{dx}=\\frac{\\sin(1t)+1t\\cos(1t)}{2e^{2t}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "parametric",
+    "title": "Parametric differentiation · practice 3",
+    "prompt": "Find dy/dx for this parametric curve.",
+    "math": "x=3t,\\quad y=t^{6}",
+    "answer": "\\frac{dy}{dx}=\\frac{6}{3}t^{5}",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "note": "Divide the y rate by the x rate; both are with respect to t.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=3,\\quad dy/dt=6t^{5}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Divide the y rate by the x rate; both are with respect to t.",
+        "math": "\\frac{dy}{dx}=\\frac{6t^{5}}{3}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The constant dx/dt is nonzero for all t.",
+        "math": "\\frac{dy}{dx}=\\frac{6}{3}t^{5}"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "parametric",
+    "title": "Parametric differentiation · practice 3",
+    "prompt": "Find dy/dx for this parametric curve.",
+    "math": "x=t^2+3,\\quad y=e^{2t}\\quad(t\\ne0)",
+    "answer": "\\frac{dy}{dx}=\\frac{2e^{2t}}{2t}",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "note": "Differentiate each coordinate separately before dividing.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=2t,\\quad dy/dt=2e^{2t}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate each coordinate separately before dividing.",
+        "math": "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{2e^{2t}}{2t}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Exclude t = 0 because dx/dt vanishes there.",
+        "math": "\\frac{dy}{dx}=\\frac{2e^{2t}}{2t}"
+      }
+    ]
+  },
+  {
+    "id": "diff-parametric-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "parametric",
+    "title": "Parametric differentiation · practice 3",
+    "prompt": "Find dy/dx for this parametric curve.",
+    "math": "x=e^{3t},\\quad y=t\\sin(2t)",
+    "answer": "\\frac{dy}{dx}=\\frac{\\sin(2t)+2t\\cos(2t)}{3e^{3t}}",
+    "hint": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+    "note": "The y coordinate needs the product rule, while x needs the exponential chain rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate x and y with respect to the parameter, then divide. Requires dx/dt ≠ 0.",
+        "math": "dx/dt=3e^{3t},\\quad dy/dt=\\sin(2t)+2t\\cos(2t)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The y coordinate needs the product rule, while x needs the exponential chain rule.",
+        "math": "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "dx/dt is never zero, so all real t are allowed.",
+        "math": "\\frac{dy}{dx}=\\frac{\\sin(2t)+2t\\cos(2t)}{3e^{3t}}"
+      }
+    ]
+  }
+]

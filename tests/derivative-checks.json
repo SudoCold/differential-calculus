@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "diff-power-easy-practice-2",
+    "f": "x**5",
+    "df": "5*x**4",
+    "xs": [
+      0.4,
+      1.2,
+      1.8
+    ]
+  },
+  {
+    "id": "diff-power-medium-practice-2",
+    "f": "2/x**5+1*Math.sqrt(x)",
+    "df": "-10/x**6+1/(2*Math.sqrt(x))",
+    "xs": [
+      0.8,
+      1.4,
+      2
+    ]
+  },
+  {
+    "id": "diff-power-hard-practice-2",
+    "f": "(x**2+1/x)**5",
+    "df": "5*(x**2+1/x)**4*(2*x**1-1/x**2)",
+    "xs": [
+      0.7,
+      1.3,
+      1.8
+    ]
+  },
+  {
+    "id": "diff-constant-easy-practice-2",
+    "f": "2+Math.sqrt(5)",
+    "df": "0",
+    "xs": [
+      -1,
+      0.5,
+      2
+    ]
+  },
+  {
+    "id": "diff-constant-medium-practice-2",
+    "f": "Math.log(2)**5+Math.exp(1)",
+    "df": "0",
+    "xs": [
+      -1,
+      0.5,
+      2
+    ]
+  },
+  {
+    "id": "diff-constant-hard-practice-2",
+    "f": "Math.log(2)*x**5+Math.PI**2",
+    "df": "5*Math.log(2)*x**4",
+    "xs": [
+      0.3,
+      0.8,
+      1.5
+    ]
+  },
+  {
+    "id": "diff-linearity-easy-practice-2",
+    "f": "2*x**3-1*x+2",
+    "df": "6*x*x-1",
+    "xs": [
+      -0.7,
+      0.8,
+      1.4
+    ]
+  },
+  {
+    "id": "diff-linearity-medium-practice-2",
+    "f": "2*Math.sin(x)+1*Math.cos(x)+5*Math.exp(x)",
+    "df": "2*Math.cos(x)-1*Math.sin(x)+5*Math.exp(x)",
+    "xs": [
+      -0.4,
+      0.6,
+      1.1
+    ]
+  },
+  {
+    "id": "diff-linearity-hard-practice-2",
+    "f": "2*Math.log(1+x*x)-1*Math.cos(2*x)+5*Math.exp(-x)",
+    "df": "4*x/(1+x*x)+2*Math.sin(2*x)-5*Math.exp(-x)",
+    "xs": [
+      -0.4,
+      0.7,
+      1.3
+    ]
+  },
+  {
+    "id": "diff-product-easy-practice-2",
+    "f": "(x+2)*(x+1)",
+    "df": "2*x+3",
+    "xs": [
+      -0.5,
+      0.4,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-product-medium-practice-2",
+    "f": "x**5*Math.exp(2*x)",
+    "df": "x**4*Math.exp(2*x)*(5+2*x)",
+    "xs": [
+      -0.3,
+      0.4,
+      0.8
+    ]
+  },
+  {
+    "id": "diff-product-hard-practice-2",
+    "f": "Math.log(x)*Math.sin(2*x*x)",
+    "df": "Math.sin(2*x*x)/x+4*x*Math.log(x)*Math.cos(2*x*x)",
+    "xs": [
+      0.4,
+      0.8,
+      1.4
+    ]
+  },
+  {
+    "id": "diff-quotient-easy-practice-2",
+    "f": "(2*x+1)/(x+3)",
+    "df": "5/(x+3)**2",
+    "xs": [
+      -0.5,
+      0.7,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-quotient-medium-practice-2",
+    "f": "x**5/Math.exp(2*x)",
+    "df": "x**4*(5-2*x)*Math.exp(-2*x)",
+    "xs": [
+      0.4,
+      1.1,
+      1.8
+    ]
+  },
+  {
+    "id": "diff-quotient-hard-practice-2",
+    "f": "Math.log(1+x*x)/(x+2)",
+    "df": "(2*x*(x+2)/(1+x*x)-Math.log(1+x*x))/(x+2)**2",
+    "xs": [
+      -0.4,
+      0.6,
+      1.5
+    ]
+  },
+  {
+    "id": "diff-chain-easy-practice-2",
+    "f": "(2*x+1)**5",
+    "df": "10*(2*x+1)**4",
+    "xs": [
+      -0.2,
+      0.4,
+      0.8
+    ]
+  },
+  {
+    "id": "diff-chain-medium-practice-2",
+    "f": "Math.cos(2*x*x+1)",
+    "df": "-4*x*Math.sin(2*x*x+1)",
+    "xs": [
+      -0.4,
+      0.5,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-chain-hard-practice-2",
+    "f": "Math.log(1+Math.exp(2*x*x))",
+    "df": "4*x*Math.exp(2*x*x)/(1+Math.exp(2*x*x))",
+    "xs": [
+      -0.5,
+      0.4,
+      0.9
+    ]
+  },
+  {
+    "id": "diff-exponential-easy-practice-2",
+    "f": "2**x",
+    "df": "2**x*Math.log(2)",
+    "xs": [
+      -0.7,
+      0.5,
+      1.4
+    ]
+  },
+  {
+    "id": "diff-exponential-medium-practice-2",
+    "f": "Math.exp(2*x*x+1*x)",
+    "df": "(4*x+1)*Math.exp(2*x*x+1*x)",
+    "xs": [
+      -0.4,
+      0.2,
+      0.6
+    ]
+  },
+  {
+    "id": "diff-exponential-hard-practice-2",
+    "f": "Math.exp(2*x)*Math.cos(1*x)",
+    "df": "Math.exp(2*x)*(2*Math.cos(1*x)-1*Math.sin(1*x))",
+    "xs": [
+      -0.4,
+      0.3,
+      0.8
+    ]
+  },
+  {
+    "id": "diff-logarithmic-easy-practice-2",
+    "f": "Math.log(x)/Math.log(2)",
+    "df": "1/(x*Math.log(2))",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-logarithmic-medium-practice-2",
+    "f": "Math.log(2*x+1)",
+    "df": "2/(2*x+1)",
+    "xs": [
+      0.1,
+      0.7,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-logarithmic-hard-practice-2",
+    "f": "Math.log(Math.sin(2*x))",
+    "df": "2/Math.tan(2*x)",
+    "xs": [
+      0.2,
+      0.3,
+      0.4
+    ]
+  },
+  {
+    "id": "diff-trig-easy-practice-2",
+    "f": "Math.sin(2*x)",
+    "df": "2*Math.cos(2*x)",
+    "xs": [
+      -0.3,
+      0.4,
+      0.9
+    ]
+  },
+  {
+    "id": "diff-trig-medium-practice-2",
+    "f": "1/Math.tan(2*x+1)",
+    "df": "-2/Math.sin(2*x+1)**2",
+    "xs": [
+      0.11,
+      0.24,
+      0.39
+    ]
+  },
+  {
+    "id": "diff-trig-hard-practice-2",
+    "f": "Math.tan(2*x)/Math.cos(2*x)",
+    "df": "2/Math.cos(2*x)*(1/Math.cos(2*x)**2+Math.tan(2*x)**2)",
+    "xs": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-easy-practice-2",
+    "f": "Math.acos(x/2)",
+    "df": "-1/Math.sqrt(4-x*x)",
+    "xs": [
+      -0.4,
+      0.5,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-medium-practice-2",
+    "f": "Math.atan(2*x*x)",
+    "df": "4*x/(1+4*x**4)",
+    "xs": [
+      -0.5,
+      0.3,
+      0.9
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-hard-practice-2",
+    "f": "Math.acos(1/(2*x+1))",
+    "df": "2/(Math.abs(2*x+1)*Math.sqrt((2*x+1)**2-1))",
+    "xs": [
+      0.7,
+      1.1,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-easy-practice-2",
+    "f": "Math.cosh(2*x)",
+    "df": "2*Math.sinh(2*x)",
+    "xs": [
+      -0.4,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-medium-practice-2",
+    "f": "Math.tanh(2*x*x)",
+    "df": "4*x/Math.cosh(2*x*x)**2",
+    "xs": [
+      -0.6,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-hard-practice-2",
+    "f": "x*Math.sinh(2*x*x)",
+    "df": "Math.sinh(2*x*x)+4*x*x*Math.cosh(2*x*x)",
+    "xs": [
+      -0.4,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-easy-practice-2",
+    "f": "Math.asinh(2*x)",
+    "df": "2/Math.sqrt(1+4*x*x)",
+    "xs": [
+      -0.5,
+      0.4,
+      1.3
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-medium-practice-2",
+    "f": "Math.acosh(2*x+1)",
+    "df": "2/Math.sqrt((2*x+1)**2-1)",
+    "xs": [
+      0.4,
+      0.8,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-hard-practice-2",
+    "f": "Math.atanh(Math.sin(2*x))",
+    "df": "2/Math.cos(2*x)",
+    "xs": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "id": "diff-implicit-easy-practice-2",
+    "f": "Math.sqrt(25-x*x)",
+    "df": "-x/Math.sqrt(25-x*x)",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-implicit-medium-practice-2",
+    "f": "Math.sqrt(25-2*x*x)",
+    "df": "-2*x/Math.sqrt(25-2*x*x)",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-implicit-hard-practice-2",
+    "f": "(-3*x+Math.sqrt(5*x*x+100))/2",
+    "df": "(()=>{const y=(-3*x+Math.sqrt(5*x*x+100))/2;return -(2*x+3*y)/(3*x+2*y)})()",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-log-diff-easy-practice-2",
+    "f": "x**(2*x)",
+    "df": "2*x**(2*x)*(Math.log(x)+1)",
+    "xs": [
+      0.4,
+      0.8,
+      1.3
+    ]
+  },
+  {
+    "id": "diff-log-diff-medium-practice-2",
+    "f": "(x+2)**x",
+    "df": "(x+2)**x*(Math.log(x+2)+x/(x+2))",
+    "xs": [
+      -0.4,
+      0.5,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-log-diff-hard-practice-2",
+    "f": "(2*x+1)**Math.sin(x)",
+    "df": "(2*x+1)**Math.sin(x)*(Math.cos(x)*Math.log(2*x+1)+2*Math.sin(x)/(2*x+1))",
+    "xs": [
+      0.2,
+      0.6,
+      1.1
+    ]
+  },
+  {
+    "id": "diff-parametric-easy-practice-2",
+    "f": "x**5",
+    "df": "5*x**4",
+    "xs": [
+      0.4,
+      0.8,
+      1.3
+    ],
+    "parametricDx": "2",
+    "reportedSlope": "5/2*x**4"
+  },
+  {
+    "id": "diff-parametric-medium-practice-2",
+    "f": "Math.exp(1*x)",
+    "df": "1*Math.exp(1*x)",
+    "xs": [
+      0.4,
+      0.8,
+      1.3
+    ],
+    "parametricDx": "2*x",
+    "reportedSlope": "1*Math.exp(1*x)/(2*x)"
+  },
+  {
+    "id": "diff-parametric-hard-practice-2",
+    "f": "x*Math.sin(1*x)",
+    "df": "Math.sin(1*x)+1*x*Math.cos(1*x)",
+    "xs": [
+      0.3,
+      0.7,
+      1.1
+    ],
+    "parametricDx": "2*Math.exp(2*x)",
+    "reportedSlope": "(Math.sin(1*x)+1*x*Math.cos(1*x))/(2*Math.exp(2*x))"
+  },
+  {
+    "id": "diff-inverse-function-easy-practice-2",
+    "f": "2*x+1",
+    "df": "2",
+    "xs": [
+      0.2,
+      0.6,
+      1
+    ],
+    "inverseAt": 1,
+    "reportedInverse": 0.5,
+    "target": 3
+  },
+  {
+    "id": "diff-inverse-function-medium-practice-2",
+    "f": "x**3+2*x",
+    "df": "3*x*x+2",
+    "xs": [
+      0.2,
+      0.6,
+      1
+    ],
+    "inverseAt": 1,
+    "reportedInverse": 0.2,
+    "target": 3
+  },
+  {
+    "id": "diff-inverse-function-hard-practice-2",
+    "f": "Math.exp(2*x)+1*x",
+    "df": "2*Math.exp(2*x)+1",
+    "xs": [
+      -0.3,
+      0.2,
+      0.6
+    ],
+    "inverseAt": 0,
+    "reportedInverse": 0.3333333333333333,
+    "target": 1
+  },
+  {
+    "id": "diff-higher-order-easy-practice-2",
+    "f": "5*x**4",
+    "df": "20*x**3",
+    "xs": [
+      0.3,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-higher-order-medium-practice-2",
+    "f": "Math.exp(2*x)*(2*Math.sin(x)+Math.cos(x))",
+    "df": "Math.exp(2*x)*(3*Math.sin(x)+4*Math.cos(x))",
+    "xs": [
+      -0.3,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-higher-order-hard-practice-2",
+    "f": "Math.exp(2*x)*(4*x+4)",
+    "df": "Math.exp(2*x)*(8*x+12)",
+    "xs": [
+      -0.2,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-definition-easy-practice-2",
+    "f": "2*x+1",
+    "df": "2",
+    "xs": [
+      -0.5,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-definition-medium-practice-2",
+    "f": "2*x*x+1",
+    "df": "4*x",
+    "xs": [
+      -0.5,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-definition-hard-practice-2",
+    "f": "1/(2*x+1)",
+    "df": "-2/(2*x+1)**2",
+    "xs": [
+      0.3,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-power-easy-practice-3",
+    "f": "x**6",
+    "df": "6*x**5",
+    "xs": [
+      0.4,
+      1.2,
+      1.8
+    ]
+  },
+  {
+    "id": "diff-power-medium-practice-3",
+    "f": "3/x**6+2*Math.sqrt(x)",
+    "df": "-18/x**7+2/(2*Math.sqrt(x))",
+    "xs": [
+      0.8,
+      1.4,
+      2
+    ]
+  },
+  {
+    "id": "diff-power-hard-practice-3",
+    "f": "(x**3+2/x)**6",
+    "df": "6*(x**3+2/x)**5*(3*x**2-2/x**2)",
+    "xs": [
+      0.7,
+      1.3,
+      1.8
+    ]
+  },
+  {
+    "id": "diff-constant-easy-practice-3",
+    "f": "3+Math.sqrt(6)",
+    "df": "0",
+    "xs": [
+      -1,
+      0.5,
+      2
+    ]
+  },
+  {
+    "id": "diff-constant-medium-practice-3",
+    "f": "Math.log(3)**6+Math.exp(2)",
+    "df": "0",
+    "xs": [
+      -1,
+      0.5,
+      2
+    ]
+  },
+  {
+    "id": "diff-constant-hard-practice-3",
+    "f": "Math.log(3)*x**6+Math.PI**3",
+    "df": "6*Math.log(3)*x**5",
+    "xs": [
+      0.3,
+      0.8,
+      1.5
+    ]
+  },
+  {
+    "id": "diff-linearity-easy-practice-3",
+    "f": "3*x**3-2*x+3",
+    "df": "9*x*x-2",
+    "xs": [
+      -0.7,
+      0.8,
+      1.4
+    ]
+  },
+  {
+    "id": "diff-linearity-medium-practice-3",
+    "f": "3*Math.sin(x)+2*Math.cos(x)+6*Math.exp(x)",
+    "df": "3*Math.cos(x)-2*Math.sin(x)+6*Math.exp(x)",
+    "xs": [
+      -0.4,
+      0.6,
+      1.1
+    ]
+  },
+  {
+    "id": "diff-linearity-hard-practice-3",
+    "f": "3*Math.log(1+x*x)-2*Math.cos(3*x)+6*Math.exp(-x)",
+    "df": "6*x/(1+x*x)+6*Math.sin(3*x)-6*Math.exp(-x)",
+    "xs": [
+      -0.4,
+      0.7,
+      1.3
+    ]
+  },
+  {
+    "id": "diff-product-easy-practice-3",
+    "f": "(x+3)*(x+2)",
+    "df": "2*x+5",
+    "xs": [
+      -0.5,
+      0.4,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-product-medium-practice-3",
+    "f": "x**6*Math.exp(3*x)",
+    "df": "x**5*Math.exp(3*x)*(6+3*x)",
+    "xs": [
+      -0.3,
+      0.4,
+      0.8
+    ]
+  },
+  {
+    "id": "diff-product-hard-practice-3",
+    "f": "Math.log(x)*Math.sin(3*x*x)",
+    "df": "Math.sin(3*x*x)/x+6*x*Math.log(x)*Math.cos(3*x*x)",
+    "xs": [
+      0.4,
+      0.8,
+      1.4
+    ]
+  },
+  {
+    "id": "diff-quotient-easy-practice-3",
+    "f": "(3*x+2)/(x+4)",
+    "df": "10/(x+4)**2",
+    "xs": [
+      -0.5,
+      0.7,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-quotient-medium-practice-3",
+    "f": "x**6/Math.exp(3*x)",
+    "df": "x**5*(6-3*x)*Math.exp(-3*x)",
+    "xs": [
+      0.4,
+      1.1,
+      1.8
+    ]
+  },
+  {
+    "id": "diff-quotient-hard-practice-3",
+    "f": "Math.log(1+x*x)/(x+3)",
+    "df": "(2*x*(x+3)/(1+x*x)-Math.log(1+x*x))/(x+3)**2",
+    "xs": [
+      -0.4,
+      0.6,
+      1.5
+    ]
+  },
+  {
+    "id": "diff-chain-easy-practice-3",
+    "f": "(3*x+2)**6",
+    "df": "18*(3*x+2)**5",
+    "xs": [
+      -0.2,
+      0.4,
+      0.8
+    ]
+  },
+  {
+    "id": "diff-chain-medium-practice-3",
+    "f": "Math.cos(3*x*x+2)",
+    "df": "-6*x*Math.sin(3*x*x+2)",
+    "xs": [
+      -0.4,
+      0.5,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-chain-hard-practice-3",
+    "f": "Math.log(1+Math.exp(3*x*x))",
+    "df": "6*x*Math.exp(3*x*x)/(1+Math.exp(3*x*x))",
+    "xs": [
+      -0.5,
+      0.4,
+      0.9
+    ]
+  },
+  {
+    "id": "diff-exponential-easy-practice-3",
+    "f": "3**x",
+    "df": "3**x*Math.log(3)",
+    "xs": [
+      -0.7,
+      0.5,
+      1.4
+    ]
+  },
+  {
+    "id": "diff-exponential-medium-practice-3",
+    "f": "Math.exp(3*x*x+2*x)",
+    "df": "(6*x+2)*Math.exp(3*x*x+2*x)",
+    "xs": [
+      -0.4,
+      0.2,
+      0.6
+    ]
+  },
+  {
+    "id": "diff-exponential-hard-practice-3",
+    "f": "Math.exp(3*x)*Math.cos(2*x)",
+    "df": "Math.exp(3*x)*(3*Math.cos(2*x)-2*Math.sin(2*x))",
+    "xs": [
+      -0.4,
+      0.3,
+      0.8
+    ]
+  },
+  {
+    "id": "diff-logarithmic-easy-practice-3",
+    "f": "Math.log(x)/Math.log(3)",
+    "df": "1/(x*Math.log(3))",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-logarithmic-medium-practice-3",
+    "f": "Math.log(3*x+2)",
+    "df": "3/(3*x+2)",
+    "xs": [
+      0.1,
+      0.7,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-logarithmic-hard-practice-3",
+    "f": "Math.log(Math.sin(3*x))",
+    "df": "3/Math.tan(3*x)",
+    "xs": [
+      0.2,
+      0.3,
+      0.4
+    ]
+  },
+  {
+    "id": "diff-trig-easy-practice-3",
+    "f": "Math.sin(3*x)",
+    "df": "3*Math.cos(3*x)",
+    "xs": [
+      -0.3,
+      0.4,
+      0.9
+    ]
+  },
+  {
+    "id": "diff-trig-medium-practice-3",
+    "f": "1/Math.tan(3*x+2)",
+    "df": "-3/Math.sin(3*x+2)**2",
+    "xs": [
+      0.11,
+      0.24,
+      0.39
+    ]
+  },
+  {
+    "id": "diff-trig-hard-practice-3",
+    "f": "Math.tan(3*x)/Math.cos(3*x)",
+    "df": "3/Math.cos(3*x)*(1/Math.cos(3*x)**2+Math.tan(3*x)**2)",
+    "xs": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-easy-practice-3",
+    "f": "Math.acos(x/3)",
+    "df": "-1/Math.sqrt(9-x*x)",
+    "xs": [
+      -0.4,
+      0.5,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-medium-practice-3",
+    "f": "Math.atan(3*x*x)",
+    "df": "6*x/(1+9*x**4)",
+    "xs": [
+      -0.5,
+      0.3,
+      0.9
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-hard-practice-3",
+    "f": "Math.acos(1/(3*x+2))",
+    "df": "3/(Math.abs(3*x+2)*Math.sqrt((3*x+2)**2-1))",
+    "xs": [
+      0.7,
+      1.1,
+      1.6
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-easy-practice-3",
+    "f": "Math.cosh(3*x)",
+    "df": "3*Math.sinh(3*x)",
+    "xs": [
+      -0.4,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-medium-practice-3",
+    "f": "Math.tanh(3*x*x)",
+    "df": "6*x/Math.cosh(3*x*x)**2",
+    "xs": [
+      -0.6,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-hard-practice-3",
+    "f": "x*Math.sinh(3*x*x)",
+    "df": "Math.sinh(3*x*x)+6*x*x*Math.cosh(3*x*x)",
+    "xs": [
+      -0.4,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-easy-practice-3",
+    "f": "Math.asinh(3*x)",
+    "df": "3/Math.sqrt(1+9*x*x)",
+    "xs": [
+      -0.5,
+      0.4,
+      1.3
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-medium-practice-3",
+    "f": "Math.acosh(3*x+2)",
+    "df": "3/Math.sqrt((3*x+2)**2-1)",
+    "xs": [
+      0.4,
+      0.8,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-inverse-hyperbolic-hard-practice-3",
+    "f": "Math.atanh(Math.sin(3*x))",
+    "df": "3/Math.cos(3*x)",
+    "xs": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "id": "diff-implicit-easy-practice-3",
+    "f": "Math.sqrt(36-x*x)",
+    "df": "-x/Math.sqrt(36-x*x)",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-implicit-medium-practice-3",
+    "f": "Math.sqrt(36-3*x*x)",
+    "df": "-3*x/Math.sqrt(36-3*x*x)",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-implicit-hard-practice-3",
+    "f": "(-4*x+Math.sqrt(12*x*x+144))/2",
+    "df": "(()=>{const y=(-4*x+Math.sqrt(12*x*x+144))/2;return -(2*x+4*y)/(4*x+2*y)})()",
+    "xs": [
+      0.4,
+      1.2,
+      2
+    ]
+  },
+  {
+    "id": "diff-log-diff-easy-practice-3",
+    "f": "x**(3*x)",
+    "df": "3*x**(3*x)*(Math.log(x)+1)",
+    "xs": [
+      0.4,
+      0.8,
+      1.3
+    ]
+  },
+  {
+    "id": "diff-log-diff-medium-practice-3",
+    "f": "(x+3)**x",
+    "df": "(x+3)**x*(Math.log(x+3)+x/(x+3))",
+    "xs": [
+      -0.4,
+      0.5,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-log-diff-hard-practice-3",
+    "f": "(3*x+2)**Math.sin(x)",
+    "df": "(3*x+2)**Math.sin(x)*(Math.cos(x)*Math.log(3*x+2)+3*Math.sin(x)/(3*x+2))",
+    "xs": [
+      0.2,
+      0.6,
+      1.1
+    ]
+  },
+  {
+    "id": "diff-parametric-easy-practice-3",
+    "f": "x**6",
+    "df": "6*x**5",
+    "xs": [
+      0.4,
+      0.8,
+      1.3
+    ],
+    "parametricDx": "3",
+    "reportedSlope": "6/3*x**5"
+  },
+  {
+    "id": "diff-parametric-medium-practice-3",
+    "f": "Math.exp(2*x)",
+    "df": "2*Math.exp(2*x)",
+    "xs": [
+      0.4,
+      0.8,
+      1.3
+    ],
+    "parametricDx": "2*x",
+    "reportedSlope": "2*Math.exp(2*x)/(2*x)"
+  },
+  {
+    "id": "diff-parametric-hard-practice-3",
+    "f": "x*Math.sin(2*x)",
+    "df": "Math.sin(2*x)+2*x*Math.cos(2*x)",
+    "xs": [
+      0.3,
+      0.7,
+      1.1
+    ],
+    "parametricDx": "3*Math.exp(3*x)",
+    "reportedSlope": "(Math.sin(2*x)+2*x*Math.cos(2*x))/(3*Math.exp(3*x))"
+  },
+  {
+    "id": "diff-inverse-function-easy-practice-3",
+    "f": "3*x+2",
+    "df": "3",
+    "xs": [
+      0.2,
+      0.6,
+      1
+    ],
+    "inverseAt": 1,
+    "reportedInverse": 0.3333333333333333,
+    "target": 5
+  },
+  {
+    "id": "diff-inverse-function-medium-practice-3",
+    "f": "x**3+3*x",
+    "df": "3*x*x+3",
+    "xs": [
+      0.2,
+      0.6,
+      1
+    ],
+    "inverseAt": 1,
+    "reportedInverse": 0.16666666666666666,
+    "target": 4
+  },
+  {
+    "id": "diff-inverse-function-hard-practice-3",
+    "f": "Math.exp(3*x)+2*x",
+    "df": "3*Math.exp(3*x)+2",
+    "xs": [
+      -0.3,
+      0.2,
+      0.6
+    ],
+    "inverseAt": 0,
+    "reportedInverse": 0.2,
+    "target": 1
+  },
+  {
+    "id": "diff-higher-order-easy-practice-3",
+    "f": "6*x**5",
+    "df": "30*x**4",
+    "xs": [
+      0.3,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-higher-order-medium-practice-3",
+    "f": "Math.exp(3*x)*(3*Math.sin(x)+Math.cos(x))",
+    "df": "Math.exp(3*x)*(8*Math.sin(x)+6*Math.cos(x))",
+    "xs": [
+      -0.3,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-higher-order-hard-practice-3",
+    "f": "Math.exp(3*x)*(9*x+6)",
+    "df": "Math.exp(3*x)*(27*x+27)",
+    "xs": [
+      -0.2,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "id": "diff-definition-easy-practice-3",
+    "f": "3*x+2",
+    "df": "3",
+    "xs": [
+      -0.5,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-definition-medium-practice-3",
+    "f": "3*x*x+2",
+    "df": "6*x",
+    "xs": [
+      -0.5,
+      0.7,
+      1.2
+    ]
+  },
+  {
+    "id": "diff-definition-hard-practice-3",
+    "f": "1/(3*x+2)",
+    "df": "-3/(3*x+2)**2",
+    "xs": [
+      0.3,
+      0.7,
+      1.2
+    ]
+  }
+]

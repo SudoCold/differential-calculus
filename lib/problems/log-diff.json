@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-log-diff-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=x^x\\quad(x>0)",
+    "answer": "y'=x^x(\\ln x+1)",
+    "note": "ln y = x ln x, so y′/y = ln x + 1.",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=x\\ln x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "ln y = x ln x, so y′/y = ln x + 1.",
+        "math": "y'/y=\\ln x+x(1/x)=\\ln x+1"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "y'=x^x(\\ln x+1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=(\\sin x)^x\\quad(0<x<\\pi)",
+    "answer": "y'=(\\sin x)^x\\left(\\ln(\\sin x)+x\\cot x\\right)",
+    "note": "Take ln y = x ln(sin x) and apply the product rule.",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=x\\ln(\\sin x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Take ln y = x ln(sin x) and apply the product rule.",
+        "math": "y'/y=\\ln(\\sin x)+x\\frac{\\cos x}{\\sin x}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "y'=(\\sin x)^x\\left(\\ln(\\sin x)+x\\cot x\\right)"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=x^{\\sin x}(\\ln x)^{\\cos x}\\quad(x>1)",
+    "answer": "y'=y\\left[\\cos x\\ln x+\\frac{\\sin x}x-\\sin x\\ln(\\ln x)+\\frac{\\cos x}{x\\ln x}\\right]",
+    "note": "Take logarithms of both factors and differentiate each product. Here y is the original function.",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=\\sin x\\ln x+\\cos x\\ln(\\ln x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Take logarithms of both factors and differentiate each product. Here y is the original function.",
+        "math": "\\frac{y'}y=\\cos x\\ln x+\\frac{\\sin x}x-\\sin x\\ln(\\ln x)+\\frac{\\cos x}{x\\ln x}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "y'=y\\left[\\cos x\\ln x+\\frac{\\sin x}x-\\sin x\\ln(\\ln x)+\\frac{\\cos x}{x\\ln x}\\right]"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=x^{2x}\\quad(x>0)",
+    "answer": "y'=2x^{2x}(\\ln x+1)",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "note": "Take logarithms to bring the variable exponent down, then differentiate the product.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=2x\\ln x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Take logarithms to bring the variable exponent down, then differentiate the product.",
+        "math": "y'/y=2\\ln x+2x(1/x)=2(\\ln x+1)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Multiply back by y = x^(2x); require x > 0.",
+        "math": "y'=2x^{2x}(\\ln x+1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=(x+2)^x",
+    "answer": "y'=(x+2)^x\\left[\\ln(x+2)+\\frac{x}{x+2}\\right]",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "note": "Differentiate the product on the logarithmic side, then multiply by the original y.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=x\\ln(x+2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the product on the logarithmic side, then multiply by the original y.",
+        "math": "y'/y=\\ln(x+2)+x/(x+2)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "For a positive base, require x > −2.",
+        "math": "y'=(x+2)^x\\left[\\ln(x+2)+\\frac{x}{x+2}\\right]"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=(2x+1)^{\\sin x}",
+    "answer": "y'=(2x+1)^{\\sin x}\\left[\\cos x\\ln(2x+1)+\\frac{2\\sin x}{2x+1}\\right]",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "note": "Taking logarithms converts the variable power to a product.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=\\sin x\\ln(2x+1)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Taking logarithms converts the variable power to a product.",
+        "math": "y'/y=\\cos x\\ln(2x+1)+\\sin x\\frac{2}{2x+1}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Require 2x + 1 > 0.",
+        "math": "y'=(2x+1)^{\\sin x}\\left[\\cos x\\ln(2x+1)+\\frac{2\\sin x}{2x+1}\\right]"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=x^{3x}\\quad(x>0)",
+    "answer": "y'=3x^{3x}(\\ln x+1)",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "note": "Take logarithms to bring the variable exponent down, then differentiate the product.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=3x\\ln x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Take logarithms to bring the variable exponent down, then differentiate the product.",
+        "math": "y'/y=3\\ln x+3x(1/x)=3(\\ln x+1)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Multiply back by y = x^(3x); require x > 0.",
+        "math": "y'=3x^{3x}(\\ln x+1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=(x+3)^x",
+    "answer": "y'=(x+3)^x\\left[\\ln(x+3)+\\frac{x}{x+3}\\right]",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "note": "Differentiate the product on the logarithmic side, then multiply by the original y.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=x\\ln(x+3)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the product on the logarithmic side, then multiply by the original y.",
+        "math": "y'/y=\\ln(x+3)+x/(x+3)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "For a positive base, require x > −3.",
+        "math": "y'=(x+3)^x\\left[\\ln(x+3)+\\frac{x}{x+3}\\right]"
+      }
+    ]
+  },
+  {
+    "id": "diff-log-diff-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "log-diff",
+    "title": "Logarithmic differentiation · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "y=(3x+2)^{\\sin x}",
+    "answer": "y'=(3x+2)^{\\sin x}\\left[\\cos x\\ln(3x+2)+\\frac{3\\sin x}{3x+2}\\right]",
+    "hint": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+    "note": "Taking logarithms converts the variable power to a product.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "For u > 0, take logarithms to handle a variable in both the base and exponent.",
+        "math": "\\ln y=\\sin x\\ln(3x+2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Taking logarithms converts the variable power to a product.",
+        "math": "y'/y=\\cos x\\ln(3x+2)+\\sin x\\frac{3}{3x+2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Require 3x + 2 > 0.",
+        "math": "y'=(3x+2)^{\\sin x}\\left[\\cos x\\ln(3x+2)+\\frac{3\\sin x}{3x+2}\\right]"
+      }
+    ]
+  }
+]

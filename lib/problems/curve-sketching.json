@@ -1,0 +1,278 @@
+[
+  {
+    "id": "curve-sketching-parabola",
+    "topic": "curve-sketching",
+    "difficulty": "easy",
+    "rule": "curve-sketching",
+    "title": "Meet the turning point",
+    "prompt": "Find the intercepts, vertex, intervals of increase and decrease, and concavity. Use them to sketch the curve.",
+    "math": "f(x)=x^2-4x+3",
+    "hint": "Solve f′ = 0, then inspect the sign of f″.",
+    "answer": "\\text{Minimum }(2,-1);\\quad\\text{concave up on }\\mathbb R",
+    "steps": [
+      {
+        "title": "Find intercepts",
+        "explanation": "Domain ℝ. Intercepts: (1,0), (3,0), (0,3).",
+        "math": "f=(x-1)(x-3)"
+      },
+      {
+        "title": "Find the vertex",
+        "explanation": "Decreasing on (−∞,2), increasing on (2,∞).",
+        "math": "f'=2x-4=0\\Rightarrow x=2,\\quad f(2)=-1"
+      },
+      {
+        "title": "Describe the shape",
+        "explanation": "Concave up everywhere. No inflection points or asymptotes; both ends tend to +∞.",
+        "math": "f''=2>0"
+      }
+    ],
+    "note": "Concave up everywhere. No inflection points or asymptotes; both ends tend to +∞."
+  },
+  {
+    "id": "curve-sketching-cubic",
+    "topic": "curve-sketching",
+    "difficulty": "easy",
+    "rule": "curve-sketching",
+    "title": "A cubic at the origin",
+    "prompt": "Find intercepts, monotonicity, concavity, and inflection points, then describe the sketch.",
+    "math": "f(x)=x^3",
+    "hint": "A zero derivative need not indicate an extremum.",
+    "answer": "\\text{Inflection }(0,0);\\quad\\text{increasing on }\\mathbb R",
+    "steps": [
+      {
+        "title": "Differentiate twice",
+        "explanation": "Domain ℝ; the only intercept is (0,0).",
+        "math": "f'=3x^2,\\quad f''=6x"
+      },
+      {
+        "title": "Check monotonicity",
+        "explanation": "Positive slope on both sides of zero: no local extremum.",
+        "math": "f'>0\\text{ for }x\\ne0"
+      },
+      {
+        "title": "Read concavity",
+        "explanation": "Concave down for x < 0 and up for x > 0. No asymptotes; left end falls to −∞, right end rises to +∞.",
+        "math": "f''(0)=0,\\quad f(0)=0"
+      }
+    ],
+    "note": "Concave down for x < 0 and up for x > 0. No asymptotes; left end falls to −∞, right end rises to +∞."
+  },
+  {
+    "id": "curve-sketching-negative-parabola",
+    "topic": "curve-sketching",
+    "difficulty": "easy",
+    "rule": "curve-sketching",
+    "title": "An upside-down parabola",
+    "prompt": "Find intercepts and the maximum, then describe monotonicity, concavity, and end behavior.",
+    "math": "f(x)=4-x^2",
+    "hint": "At a maximum, the slope changes from positive to negative.",
+    "answer": "\\text{Maximum }(0,4);\\quad\\text{concave down on }\\mathbb R",
+    "steps": [
+      {
+        "title": "Find intercepts",
+        "explanation": "Domain ℝ. Intercepts: (−2,0), (2,0), (0,4).",
+        "math": "4-x^2=0\\Rightarrow x=\\pm2"
+      },
+      {
+        "title": "Find the maximum",
+        "explanation": "Increasing for x < 0, decreasing for x > 0.",
+        "math": "f'=-2x=0\\Rightarrow x=0"
+      },
+      {
+        "title": "Describe the shape",
+        "explanation": "Concave down everywhere, with no inflections or asymptotes. Both ends tend to −∞.",
+        "math": "f''=-2<0"
+      }
+    ],
+    "note": "Concave down everywhere, with no inflections or asymptotes. Both ends tend to −∞."
+  },
+  {
+    "id": "curve-sketching-turning-cubic",
+    "topic": "curve-sketching",
+    "difficulty": "medium",
+    "rule": "curve-sketching",
+    "title": "Two turns, one curve",
+    "prompt": "Analyze domain, intercepts, extrema, monotonicity, concavity, and end behavior.",
+    "math": "f(x)=x^3-3x",
+    "hint": "Factor f′ and inspect its signs around −1 and 1.",
+    "answer": "\\text{Local max }(-1,2),\\quad\\text{local min }(1,-2),\\quad\\text{inflection }(0,0)",
+    "steps": [
+      {
+        "title": "Find the basics",
+        "explanation": "Domain ℝ; x-intercepts at 0 and ±√3, y-intercept at zero.",
+        "math": "f=x(x^2-3),\\quad f'=3x^2-3,\\quad f''=6x"
+      },
+      {
+        "title": "Classify critical points",
+        "explanation": "Increasing on (−∞,−1) and (1,∞), decreasing on (−1,1).",
+        "math": "f(-1)=2,\\quad f(1)=-2"
+      },
+      {
+        "title": "Complete the sketch",
+        "explanation": "Concave down for x < 0, up for x > 0. No asymptotes; left end falls to −∞ and right end rises to +∞.",
+        "math": "f''(0)=0,\\quad f(0)=0"
+      }
+    ],
+    "note": "Concave down for x < 0, up for x > 0. No asymptotes; left end falls to −∞ and right end rises to +∞."
+  },
+  {
+    "id": "curve-sketching-rational",
+    "topic": "curve-sketching",
+    "difficulty": "medium",
+    "rule": "curve-sketching",
+    "title": "A curve with a gap",
+    "prompt": "Analyze domain, intercepts, asymptotes, extrema, monotonicity, and concavity.",
+    "math": "f(x)=x+\\frac1x",
+    "hint": "Split both sign charts at the excluded point x = 0.",
+    "answer": "\\text{Local max }(-1,-2),\\quad\\text{local min }(1,2);\\quad x=0,\\ y=x\\text{ asymptotes}",
+    "steps": [
+      {
+        "title": "Domain and asymptotes",
+        "explanation": "x ≠ 0. No real intercepts. At zero the left branch tends to −∞ and the right to +∞. At infinity the graph follows y = x.",
+        "math": "f-x=1/x\\to0\\quad(|x|\\to\\infty)"
+      },
+      {
+        "title": "Find turning points",
+        "explanation": "Increasing on (−∞,−1) and (1,∞); decreasing on (−1,0) and (0,1).",
+        "math": "f'=1-1/x^2=0\\Rightarrow x=\\pm1"
+      },
+      {
+        "title": "Read concavity",
+        "explanation": "Concave down for x < 0 and up for x > 0. Zero is excluded, so it is not an inflection.",
+        "math": "f''=2/x^3"
+      }
+    ],
+    "note": "Concave down for x < 0 and up for x > 0. Zero is excluded, so it is not an inflection."
+  },
+  {
+    "id": "curve-sketching-gaussian",
+    "topic": "curve-sketching",
+    "difficulty": "medium",
+    "rule": "curve-sketching",
+    "title": "The bell-shaped curve",
+    "prompt": "Find domain, intercepts, extrema, monotonicity, concavity, and asymptotes.",
+    "math": "f(x)=e^{-x^2}",
+    "hint": "The exponential is positive, so polynomial factors determine derivative signs.",
+    "answer": "\\text{Maximum }(0,1);\\quad\\text{inflections }(\\pm1/\\sqrt2,e^{-1/2})",
+    "steps": [
+      {
+        "title": "Basic features",
+        "explanation": "Domain ℝ, range (0,1]. Only y-intercept (0,1). Horizontal asymptote y = 0 at both ends.",
+        "math": "f'=-2xe^{-x^2}"
+      },
+      {
+        "title": "Find the maximum",
+        "explanation": "Increasing on (−∞,0), decreasing on (0,∞).",
+        "math": "f'=0\\Rightarrow x=0,\\quad f(0)=1"
+      },
+      {
+        "title": "Find inflections",
+        "explanation": "Concave down between ±1/√2, up outside.",
+        "math": "f''=(4x^2-2)e^{-x^2}=0\\Rightarrow x=\\pm1/\\sqrt2"
+      }
+    ],
+    "note": "Concave down between ±1/√2, up outside."
+  },
+  {
+    "id": "curve-sketching-log-over-x",
+    "topic": "curve-sketching",
+    "difficulty": "hard",
+    "rule": "curve-sketching",
+    "title": "When a logarithm turns",
+    "prompt": "Give a complete analysis: domain, intercepts, limits, extrema, monotonicity, concavity, and inflection points.",
+    "math": "f(x)=\\frac{\\ln x}x",
+    "hint": "Use the quotient rule twice. Roots of f′ and f″ have different jobs.",
+    "answer": "\\text{Maximum }(e,1/e);\\quad\\text{inflection }(e^{3/2},3/(2e^{3/2}))",
+    "steps": [
+      {
+        "title": "Domain and limits",
+        "explanation": "Domain x > 0; intercept (1,0), no y-intercept. Vertical asymptote x = 0; horizontal asymptote y = 0 as x → ∞.",
+        "math": "\\lim_{x\\to0^+}f=-\\infty,\\quad\\lim_{x\\to\\infty}f=0"
+      },
+      {
+        "title": "Find the maximum",
+        "explanation": "Increasing on (0,e), decreasing on (e,∞).",
+        "math": "f'=\\frac{1-\\ln x}{x^2}=0\\Rightarrow x=e,\\quad f(e)=1/e"
+      },
+      {
+        "title": "Analyze concavity",
+        "explanation": "Concave down on (0,e^(3/2)), up on (e^(3/2),∞).",
+        "math": "f''=\\frac{2\\ln x-3}{x^3}=0\\Rightarrow x=e^{3/2}"
+      },
+      {
+        "title": "Locate the inflection",
+        "explanation": "The second derivative changes sign here.",
+        "math": "\\left(e^{3/2},\\frac3{2e^{3/2}}\\right)"
+      }
+    ],
+    "note": "The second derivative changes sign here."
+  },
+  {
+    "id": "curve-sketching-quartic",
+    "topic": "curve-sketching",
+    "difficulty": "hard",
+    "rule": "curve-sketching",
+    "title": "The double-well curve",
+    "prompt": "Find all intercepts, extrema, inflection points, monotonicity, concavity, and end behavior.",
+    "math": "f(x)=x^4-4x^2",
+    "hint": "There are three stationary points and two inflection points.",
+    "answer": "\\text{Minima }(\\pm\\sqrt2,-4);\\quad\\text{local max }(0,0);\\quad\\text{inflections }(\\pm\\sqrt{2/3},-20/9)",
+    "steps": [
+      {
+        "title": "Intercepts and critical points",
+        "explanation": "Domain ℝ, even symmetry; intercepts at −2, 0, 2.",
+        "math": "f=x^2(x-2)(x+2),\\quad f'=4x(x^2-2)"
+      },
+      {
+        "title": "Classify extrema",
+        "explanation": "Decreasing on (−∞,−√2) and (0,√2); increasing on (−√2,0) and (√2,∞).",
+        "math": "f(\\pm\\sqrt2)=-4,\\quad f(0)=0"
+      },
+      {
+        "title": "Find inflections",
+        "explanation": "Concave down between ±√(2/3), up outside.",
+        "math": "f''=12x^2-8=0\\Rightarrow x=\\pm\\sqrt{2/3},\\quad f=-20/9"
+      },
+      {
+        "title": "End behavior",
+        "explanation": "Both minima are absolute. The central maximum is local. There are no asymptotes.",
+        "math": "\\lim_{x\\to\\pm\\infty}f=+\\infty"
+      }
+    ],
+    "note": "Both minima are absolute. The central maximum is local. There are no asymptotes."
+  },
+  {
+    "id": "curve-sketching-rational-peaks",
+    "topic": "curve-sketching",
+    "difficulty": "hard",
+    "rule": "curve-sketching",
+    "title": "Across two asymptotes",
+    "prompt": "Analyze domain, intercepts, extrema, asymptotes, monotonicity, and concavity.",
+    "math": "f(x)=\\frac{x^2}{x^2-1}",
+    "hint": "A concavity change across an asymptote is not an inflection point.",
+    "answer": "\\text{Local max }(0,0);\\quad x=\\pm1,\\ y=1\\text{ asymptotes};\\quad\\text{no inflections}",
+    "steps": [
+      {
+        "title": "Domain and asymptotes",
+        "explanation": "Exclude ±1. Only intercept (0,0). Outer sides of the vertical asymptotes tend to +∞, inner sides to −∞.",
+        "math": "f=1+\\frac1{x^2-1},\\quad\\lim_{x\\to\\pm\\infty}f=1"
+      },
+      {
+        "title": "Monotonicity",
+        "explanation": "Increasing on (−∞,−1) and (−1,0); decreasing on (0,1) and (1,∞). Local maximum at (0,0).",
+        "math": "f'=-\\frac{2x}{(x^2-1)^2}"
+      },
+      {
+        "title": "Concavity",
+        "explanation": "Concave up for |x| > 1, down on (−1,1). The numerator is strictly positive.",
+        "math": "f''=\\frac{2(3x^2+1)}{(x^2-1)^3}"
+      },
+      {
+        "title": "Finish the sketch",
+        "explanation": "No inflections: ±1 are excluded. There are no absolute extrema.",
+        "math": "\\text{No inflection points}"
+      }
+    ],
+    "note": "No inflections: ±1 are excluded. There are no absolute extrema."
+  }
+]

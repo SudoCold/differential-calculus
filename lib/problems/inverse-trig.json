@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-inverse-trig-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arctan x",
+    "answer": "f'(x)=\\frac1{1+x^2}",
+    "note": "Apply the inverse tangent derivative.",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=x,\\quad u'=1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the inverse tangent derivative.",
+        "math": "f'=\\frac{u'}{1+u^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac1{1+x^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arcsin(2x)",
+    "answer": "f'(x)=\\frac2{\\sqrt{1-4x^2}}",
+    "note": "Multiply by 2; |x| < 1/2.",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=2x,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Multiply by 2; |x| < 1/2.",
+        "math": "f'=\\frac{u'}{\\sqrt{1-u^2}}=\\frac2{\\sqrt{1-(2x)^2}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\frac2{\\sqrt{1-4x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arctan\\left(\\frac{1-x}{1+x}\\right)",
+    "answer": "f'(x)=-\\frac1{1+x^2}\\quad(x\\ne-1)",
+    "note": "The inner quotient derivative is −2/(1+x)². Simplify without restoring x = −1.",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=\\frac{1-x}{1+x},\\quad u'=\\frac{-2}{(1+x)^2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The inner quotient derivative is −2/(1+x)². Simplify without restoring x = −1.",
+        "math": "f'=\\frac{-2/(1+x)^2}{1+(1-x)^2/(1+x)^2}=\\frac{-2}{(1+x)^2+(1-x)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=-\\frac1{1+x^2}\\quad(x\\ne-1)"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arccos(x/2)",
+    "answer": "f'(x)=-\\frac1{\\sqrt{4-x^2}}",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "note": "The positive constant base lets the radical simplify without a sign change.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=x/2,\\quad u'=1/2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The positive constant base lets the radical simplify without a sign change.",
+        "math": "f'=-\\frac{1/2}{\\sqrt{1-(x/2)^2}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The derivative exists for |x| < 2.",
+        "math": "f'(x)=-\\frac1{\\sqrt{4-x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arctan(2x^2)",
+    "answer": "f'(x)=\\frac{4x}{1+4x^4}",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "note": "Square the whole argument in the inverse tangent denominator.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=2x^2,\\quad u'=4x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Square the whole argument in the inverse tangent denominator.",
+        "math": "f'=\\frac{u'}{1+u^2}=\\frac{4x}{1+(2x^2)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for every real x.",
+        "math": "f'(x)=\\frac{4x}{1+4x^4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arcsec}(2x+1)",
+    "answer": "f'(x)=\\frac{2}{|2x+1|\\sqrt{(2x+1)^2-1}}",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "note": "The absolute value in the inverse secant formula must remain.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=2x+1,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The absolute value in the inverse secant formula must remain.",
+        "math": "f'=\\frac{u'}{|u|\\sqrt{u^2-1}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Require |2x + 1| > 1.",
+        "math": "f'(x)=\\frac{2}{|2x+1|\\sqrt{(2x+1)^2-1}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arccos(x/3)",
+    "answer": "f'(x)=-\\frac1{\\sqrt{9-x^2}}",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "note": "The positive constant base lets the radical simplify without a sign change.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=x/3,\\quad u'=1/3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The positive constant base lets the radical simplify without a sign change.",
+        "math": "f'=-\\frac{1/3}{\\sqrt{1-(x/3)^2}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The derivative exists for |x| < 3.",
+        "math": "f'(x)=-\\frac1{\\sqrt{9-x^2}}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\arctan(3x^2)",
+    "answer": "f'(x)=\\frac{6x}{1+9x^4}",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "note": "Square the whole argument in the inverse tangent denominator.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=3x^2,\\quad u'=6x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Square the whole argument in the inverse tangent denominator.",
+        "math": "f'=\\frac{u'}{1+u^2}=\\frac{6x}{1+(3x^2)^2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for every real x.",
+        "math": "f'(x)=\\frac{6x}{1+9x^4}"
+      }
+    ]
+  },
+  {
+    "id": "diff-inverse-trig-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "inverse-trig",
+    "title": "Inverse trigonometric rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{arcsec}(3x+2)",
+    "answer": "f'(x)=\\frac{3}{|3x+2|\\sqrt{(3x+2)^2-1}}",
+    "hint": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+    "note": "The absolute value in the inverse secant formula must remain.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Standard principal branches; arccot takes values in (0, π). Arcsin/arccos derivatives need |x| < 1; arcsec/arccsc need |x| > 1.",
+        "math": "u=3x+2,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The absolute value in the inverse secant formula must remain.",
+        "math": "f'=\\frac{u'}{|u|\\sqrt{u^2-1}}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Require |3x + 2| > 1.",
+        "math": "f'(x)=\\frac{3}{|3x+2|\\sqrt{(3x+2)^2-1}}"
+      }
+    ]
+  }
+]

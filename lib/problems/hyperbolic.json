@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-hyperbolic-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\sinh(2x)",
+    "answer": "f'(x)=2\\cosh(2x)",
+    "note": "Differentiate sinh to cosh and multiply by 2.",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=2x,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate sinh to cosh and multiply by 2.",
+        "math": "f'=\\cosh u\\cdot u'=2\\cosh(2x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2\\cosh(2x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x\\tanh x",
+    "answer": "f'(x)=\\tanh x+x\\operatorname{sech}^2x",
+    "note": "Use the product rule and the derivative of tanh.",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=x,\\quad v=\\tanh x,\\quad v'=\\operatorname{sech}^2x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the product rule and the derivative of tanh.",
+        "math": "f'=(1)\\tanh x+x\\operatorname{sech}^2x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=\\tanh x+x\\operatorname{sech}^2x"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\operatorname{sech}(x^2)\\coth x",
+    "answer": "f'(x)=-2x\\operatorname{sech}(x^2)\\tanh(x^2)\\coth x-\\operatorname{sech}(x^2)\\operatorname{csch}^2x",
+    "note": "Both differentiated factors are negative; x ≠ 0.",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=\\operatorname{sech}(x^2),\\quad v=\\coth x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Both differentiated factors are negative; x ≠ 0.",
+        "math": "u'=-2x\\operatorname{sech}(x^2)\\tanh(x^2),\\quad v'=-\\operatorname{csch}^2x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=-2x\\operatorname{sech}(x^2)\\tanh(x^2)\\coth x-\\operatorname{sech}(x^2)\\operatorname{csch}^2x"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\cosh(2x)",
+    "answer": "f'(x)=2\\sinh(2x)",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "note": "The derivative of cosh is positive sinh.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=2x,\\quad u'=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The derivative of cosh is positive sinh.",
+        "math": "f'=\\sinh(u)u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=2\\sinh(2x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\tanh(2x^2)",
+    "answer": "f'(x)=4x\\operatorname{sech}^2(2x^2)",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "note": "Apply the hyperbolic tangent rule and the inner quadratic derivative.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=2x^2,\\quad u'=4x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the hyperbolic tangent rule and the inner quadratic derivative.",
+        "math": "f'=\\operatorname{sech}^2(u)u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=4x\\operatorname{sech}^2(2x^2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x\\sinh(2x^2)",
+    "answer": "f'(x)=\\sinh(2x^2)+4x^2\\cosh(2x^2)",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "note": "Combine the product rule with the inner chain rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=x,\\quad v=\\sinh(2x^2),\\quad v'=4x\\cosh(2x^2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Combine the product rule with the inner chain rule.",
+        "math": "f'=1\\cdot\\sinh(2x^2)+x[4x\\cosh(2x^2)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=\\sinh(2x^2)+4x^2\\cosh(2x^2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\cosh(3x)",
+    "answer": "f'(x)=3\\sinh(3x)",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "note": "The derivative of cosh is positive sinh.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=3x,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The derivative of cosh is positive sinh.",
+        "math": "f'=\\sinh(u)u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=3\\sinh(3x)"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=\\tanh(3x^2)",
+    "answer": "f'(x)=6x\\operatorname{sech}^2(3x^2)",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "note": "Apply the hyperbolic tangent rule and the inner quadratic derivative.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=3x^2,\\quad u'=6x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Apply the hyperbolic tangent rule and the inner quadratic derivative.",
+        "math": "f'=\\operatorname{sech}^2(u)u'"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=6x\\operatorname{sech}^2(3x^2)"
+      }
+    ]
+  },
+  {
+    "id": "diff-hyperbolic-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "hyperbolic",
+    "title": "Hyperbolic rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=x\\sinh(3x^2)",
+    "answer": "f'(x)=\\sinh(3x^2)+6x^2\\cosh(3x^2)",
+    "hint": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+    "note": "Combine the product rule with the inner chain rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "All six hyperbolic derivatives. Cosh has a positive derivative; sech has a negative derivative.",
+        "math": "u=x,\\quad v=\\sinh(3x^2),\\quad v'=6x\\cosh(3x^2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Combine the product rule with the inner chain rule.",
+        "math": "f'=1\\cdot\\sinh(3x^2)+x[6x\\cosh(3x^2)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real x.",
+        "math": "f'(x)=\\sinh(3x^2)+6x^2\\cosh(3x^2)"
+      }
+    ]
+  }
+]

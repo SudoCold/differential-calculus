@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-exponential-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "exponential",
+    "title": "Exponential rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{3x}",
+    "answer": "f'(x)=3e^{3x}",
+    "note": "Keep exp(3x) and multiply by 3.",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=3x,\\quad u'=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep exp(3x) and multiply by 3.",
+        "math": "f'=e^u u'=e^{3x}(3)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=3e^{3x}"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "exponential",
+    "title": "Exponential rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2^{x^2}",
+    "answer": "f'(x)=2x(\\ln2)2^{x^2}",
+    "note": "Multiply by ln 2 for the base and by 2x for the exponent.",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=x^2,\\quad u'=2x,\\quad a=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Multiply by ln 2 for the base and by 2x for the exponent.",
+        "math": "f'=2^u\\ln2\\cdot u'=2^{x^2}\\ln2(2x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2x(\\ln2)2^{x^2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "exponential",
+    "title": "Exponential rules",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{\\sin(x^2)}",
+    "answer": "f'(x)=2x\\cos(x^2)e^{\\sin(x^2)}",
+    "note": "Keep the exponential and differentiate sin(x²) with the chain rule.",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=\\sin(x^2),\\quad u'=2x\\cos(x^2)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the exponential and differentiate sin(x²) with the chain rule.",
+        "math": "f'=e^u u'=e^{\\sin(x^2)}\\cos(x^2)(2x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=2x\\cos(x^2)e^{\\sin(x^2)}"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "exponential",
+    "title": "Exponential rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2^x",
+    "answer": "f'(x)=2^x\\ln 2",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "note": "A fixed non-e base contributes its natural logarithm.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=x,\\quad u'=1,\\quad\\text{base}=2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "A fixed non-e base contributes its natural logarithm.",
+        "math": "f'=2^x\\ln(2)(1)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid on all real numbers.",
+        "math": "f'(x)=2^x\\ln 2"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "exponential",
+    "title": "Exponential rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{2x^2+1x}",
+    "answer": "f'(x)=(4x+1)e^{2x^2+1x}",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "note": "Keep the exponential and differentiate its whole exponent.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=2x^2+1x,\\quad u'=4x+1"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the exponential and differentiate its whole exponent.",
+        "math": "f'=e^uu'=e^{2x^2+1x}(4x+1)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for all real x.",
+        "math": "f'(x)=(4x+1)e^{2x^2+1x}"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "exponential",
+    "title": "Exponential rules · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{2x}\\cos(1x)",
+    "answer": "f'(x)=e^{2x}[2\\cos(1x)-1\\sin(1x)]",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "note": "Use the product rule and include both inner linear derivatives.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=e^{2x},\\quad v=\\cos(1x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the product rule and include both inner linear derivatives.",
+        "math": "f'=(2e^{2x})\\cos(1x)+e^{2x}[-1\\sin(1x)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; valid for every real x.",
+        "math": "f'(x)=e^{2x}[2\\cos(1x)-1\\sin(1x)]"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "exponential",
+    "title": "Exponential rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3^x",
+    "answer": "f'(x)=3^x\\ln 3",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "note": "A fixed non-e base contributes its natural logarithm.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=x,\\quad u'=1,\\quad\\text{base}=3"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "A fixed non-e base contributes its natural logarithm.",
+        "math": "f'=3^x\\ln(3)(1)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid on all real numbers.",
+        "math": "f'(x)=3^x\\ln 3"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "exponential",
+    "title": "Exponential rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{3x^2+2x}",
+    "answer": "f'(x)=(6x+2)e^{3x^2+2x}",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "note": "Keep the exponential and differentiate its whole exponent.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=3x^2+2x,\\quad u'=6x+2"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the exponential and differentiate its whole exponent.",
+        "math": "f'=e^uu'=e^{3x^2+2x}(6x+2)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Valid for all real x.",
+        "math": "f'(x)=(6x+2)e^{3x^2+2x}"
+      }
+    ]
+  },
+  {
+    "id": "diff-exponential-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "exponential",
+    "title": "Exponential rules · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=e^{3x}\\cos(2x)",
+    "answer": "f'(x)=e^{3x}[3\\cos(2x)-2\\sin(2x)]",
+    "hint": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+    "note": "Use the product rule and include both inner linear derivatives.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Keep the exponential and multiply by the inner derivative. For a fixed base a > 0, a ≠ 1, also multiply by ln(a).",
+        "math": "u=e^{3x},\\quad v=\\cos(2x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use the product rule and include both inner linear derivatives.",
+        "math": "f'=(3e^{3x})\\cos(2x)+e^{3x}[-2\\sin(2x)]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; valid for every real x.",
+        "math": "f'(x)=e^{3x}[3\\cos(2x)-2\\sin(2x)]"
+      }
+    ]
+  }
+]

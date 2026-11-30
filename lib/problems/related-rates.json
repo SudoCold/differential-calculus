@@ -1,0 +1,263 @@
+[
+  {
+    "id": "related-rates-circle",
+    "topic": "related-rates",
+    "difficulty": "easy",
+    "rule": "related-rates",
+    "title": "A growing circle",
+    "prompt": "A circle’s radius increases at 2 cm/s. How fast is its area increasing when the radius is 5 cm?",
+    "math": "A=\\pi r^2,\\qquad\\frac{dr}{dt}=2\\text{ cm/s}",
+    "hint": "Differentiate the area formula with respect to time. The radius depends on time.",
+    "answer": "\\frac{dA}{dt}=20\\pi\\text{ cm}^2/\\text{s}",
+    "steps": [
+      {
+        "title": "Connect area and radius",
+        "explanation": "Area depends on the changing radius.",
+        "math": "A=\\pi r^2"
+      },
+      {
+        "title": "Differentiate in time",
+        "explanation": "The chain rule introduces dr/dt.",
+        "math": "\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}"
+      },
+      {
+        "title": "Evaluate",
+        "explanation": "The area increases, so the rate is positive.",
+        "math": "\\frac{dA}{dt}=2\\pi(5)(2)=20\\pi\\text{ cm}^2/\\text{s}"
+      }
+    ],
+    "note": "The area increases, so the rate is positive."
+  },
+  {
+    "id": "related-rates-sphere",
+    "topic": "related-rates",
+    "difficulty": "easy",
+    "rule": "related-rates",
+    "title": "An inflating balloon",
+    "prompt": "A spherical balloon’s radius grows at 0.5 cm/s. How fast does its volume increase at radius 4 cm?",
+    "math": "V=\\frac43\\pi r^3",
+    "hint": "Differentiate first, then substitute the radius.",
+    "answer": "\\frac{dV}{dt}=32\\pi\\text{ cm}^3/\\text{s}",
+    "steps": [
+      {
+        "title": "Model the volume",
+        "explanation": "Radius depends on time.",
+        "math": "V=\\frac43\\pi r^3"
+      },
+      {
+        "title": "Differentiate",
+        "explanation": "Apply the chain rule.",
+        "math": "\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}"
+      },
+      {
+        "title": "Substitute",
+        "explanation": "Use r = 4 and dr/dt = 0.5.",
+        "math": "\\frac{dV}{dt}=4\\pi(4)^2(0.5)=32\\pi\\text{ cm}^3/\\text{s}"
+      }
+    ],
+    "note": "Use r = 4 and dr/dt = 0.5."
+  },
+  {
+    "id": "related-rates-square",
+    "topic": "related-rates",
+    "difficulty": "easy",
+    "rule": "related-rates",
+    "title": "An expanding square",
+    "prompt": "A square’s side increases at 3 m/s. How fast does its perimeter increase?",
+    "math": "P=4s,\\qquad\\frac{ds}{dt}=3\\text{ m/s}",
+    "hint": "Differentiate P = 4s with respect to time.",
+    "answer": "\\frac{dP}{dt}=12\\text{ m/s}",
+    "steps": [
+      {
+        "title": "Relate the quantities",
+        "explanation": "Perimeter is four times the side.",
+        "math": "P=4s"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "This rate does not depend on the side length.",
+        "math": "\\frac{dP}{dt}=4\\frac{ds}{dt}=4(3)=12\\text{ m/s}"
+      }
+    ],
+    "note": "This rate does not depend on the side length."
+  },
+  {
+    "id": "related-rates-ladder",
+    "topic": "related-rates",
+    "difficulty": "medium",
+    "rule": "related-rates",
+    "title": "The sliding ladder",
+    "prompt": "A 10 m ladder leans against a wall. Its foot moves away at 1 m/s. How fast is the top moving when the foot is 6 m from the wall?",
+    "math": "x^2+y^2=100",
+    "hint": "The length stays constant. First find the height at this instant.",
+    "answer": "\\frac{dy}{dt}=-\\frac34\\text{ m/s}",
+    "steps": [
+      {
+        "title": "Find the height",
+        "explanation": "Use the fixed ladder length.",
+        "math": "y=\\sqrt{100-6^2}=8"
+      },
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Both x and y depend on time.",
+        "math": "2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0"
+      },
+      {
+        "title": "Solve for the rate",
+        "explanation": "The negative sign means the top moves downward.",
+        "math": "\\frac{dy}{dt}=-\\frac xy\\frac{dx}{dt}=-\\frac68=-\\frac34\\text{ m/s}"
+      }
+    ],
+    "note": "The negative sign means the top moves downward."
+  },
+  {
+    "id": "related-rates-shadow",
+    "topic": "related-rates",
+    "difficulty": "medium",
+    "rule": "related-rates",
+    "title": "A moving shadow",
+    "prompt": "A 1.8 m tall person walks away from a 6 m lamp at 1.4 m/s. How fast does the tip of their shadow move away from the lamp?",
+    "math": "\\frac6{x+s}=\\frac{1.8}s",
+    "hint": "Let x be the person’s distance and s the shadow length. The tip is at x + s.",
+    "answer": "\\frac{d(x+s)}{dt}=2\\text{ m/s}",
+    "steps": [
+      {
+        "title": "Use similar triangles",
+        "explanation": "Cross multiply and solve for shadow length.",
+        "math": "6s=1.8(x+s)\\Rightarrow s=\\frac37x"
+      },
+      {
+        "title": "Differentiate",
+        "explanation": "The shadow grows at 0.6 m/s.",
+        "math": "\\frac{ds}{dt}=\\frac37(1.4)=0.6"
+      },
+      {
+        "title": "Track the tip",
+        "explanation": "Add the person’s speed and the shadow growth rate.",
+        "math": "\\frac{d(x+s)}{dt}=1.4+0.6=2\\text{ m/s}"
+      }
+    ],
+    "note": "Add the person’s speed and the shadow growth rate."
+  },
+  {
+    "id": "related-rates-ships",
+    "topic": "related-rates",
+    "difficulty": "medium",
+    "rule": "related-rates",
+    "title": "Two departing ships",
+    "prompt": "At noon two ships leave one port, sailing east at 12 km/h and north at 5 km/h. How fast is their separation growing at 2 p.m.?",
+    "math": "z^2=x^2+y^2",
+    "hint": "After two hours, the distances from port are 24 km east and 10 km north.",
+    "answer": "\\frac{dz}{dt}=13\\text{ km/h}",
+    "steps": [
+      {
+        "title": "Find the distances",
+        "explanation": "Use two hours of travel.",
+        "math": "x=24,\\quad y=10,\\quad z=\\sqrt{24^2+10^2}=26"
+      },
+      {
+        "title": "Differentiate",
+        "explanation": "Apply the chain rule and divide by 2.",
+        "math": "z\\frac{dz}{dt}=x\\frac{dx}{dt}+y\\frac{dy}{dt}"
+      },
+      {
+        "title": "Evaluate",
+        "explanation": "The separation increases at 13 km/h.",
+        "math": "\\frac{dz}{dt}=\\frac{24(12)+10(5)}{26}=13\\text{ km/h}"
+      }
+    ],
+    "note": "The separation increases at 13 km/h."
+  },
+  {
+    "id": "related-rates-cone",
+    "topic": "related-rates",
+    "difficulty": "hard",
+    "rule": "related-rates",
+    "title": "Filling a conical tank",
+    "prompt": "Water enters a cone-shaped tank (vertex down) at 3 m³/min. The tank is 6 m high with top radius 2 m. How fast does the water rise when it is 3 m deep?",
+    "math": "V=\\frac13\\pi r^2h",
+    "hint": "Use similar triangles to replace r with h/3 before differentiating.",
+    "answer": "\\frac{dh}{dt}=\\frac3\\pi\\text{ m/min}",
+    "steps": [
+      {
+        "title": "Relate radius and depth",
+        "explanation": "The water cone and tank are similar.",
+        "math": "r/h=2/6\\Rightarrow r=h/3"
+      },
+      {
+        "title": "Use one variable",
+        "explanation": "Substitute for the radius.",
+        "math": "V=\\frac13\\pi(h/3)^2h=\\frac{\\pi h^3}{27}"
+      },
+      {
+        "title": "Differentiate",
+        "explanation": "The inflow rate is known.",
+        "math": "\\frac{dV}{dt}=\\frac{\\pi h^2}9\\frac{dh}{dt}"
+      },
+      {
+        "title": "Evaluate",
+        "explanation": "At h = 3, the depth increases at about 0.955 m/min.",
+        "math": "3=\\pi\\frac{dh}{dt}\\Rightarrow\\frac{dh}{dt}=\\frac3\\pi\\text{ m/min}"
+      }
+    ],
+    "note": "At h = 3, the depth increases at about 0.955 m/min."
+  },
+  {
+    "id": "related-rates-radar",
+    "topic": "related-rates",
+    "difficulty": "hard",
+    "rule": "related-rates",
+    "title": "Tracking an aircraft",
+    "prompt": "An aircraft flies horizontally away from ground radar at 200 m/s and constant altitude 3,000 m. How fast does its distance from the radar grow at horizontal distance 4,000 m?",
+    "math": "s^2=x^2+3000^2",
+    "hint": "Altitude is constant. Its time derivative is zero.",
+    "answer": "\\frac{ds}{dt}=160\\text{ m/s}",
+    "steps": [
+      {
+        "title": "Find the slant distance",
+        "explanation": "Use the right triangle.",
+        "math": "s=\\sqrt{4000^2+3000^2}=5000\\text{ m}"
+      },
+      {
+        "title": "Differentiate",
+        "explanation": "The fixed altitude contributes zero.",
+        "math": "2s\\frac{ds}{dt}=2x\\frac{dx}{dt}"
+      },
+      {
+        "title": "Substitute",
+        "explanation": "Slant distance grows more slowly than horizontal distance.",
+        "math": "\\frac{ds}{dt}=\\frac{4000}{5000}(200)=160\\text{ m/s}"
+      }
+    ],
+    "note": "Slant distance grows more slowly than horizontal distance."
+  },
+  {
+    "id": "related-rates-trough",
+    "topic": "related-rates",
+    "difficulty": "hard",
+    "rule": "related-rates",
+    "title": "Water in a triangular trough",
+    "prompt": "A 10 m long trough has triangular cross section 3 m wide at the top and 2 m deep. Water enters at 2 m³/min. How fast does the water rise at depth 1 m?",
+    "math": "V=\\frac12wh(10)",
+    "hint": "The water width and depth satisfy w/h = 3/2.",
+    "answer": "\\frac{dh}{dt}=\\frac2{15}\\text{ m/min}",
+    "steps": [
+      {
+        "title": "Use similar triangles",
+        "explanation": "Express width using depth.",
+        "math": "w=\\frac32h"
+      },
+      {
+        "title": "Write the volume",
+        "explanation": "Multiply triangular area by length.",
+        "math": "V=5wh=\\frac{15}2h^2"
+      },
+      {
+        "title": "Differentiate and evaluate",
+        "explanation": "At depth 1 m, solve for the rate.",
+        "math": "2=15h\\frac{dh}{dt}\\Rightarrow\\frac{dh}{dt}=\\frac2{15}\\text{ m/min}"
+      }
+    ],
+    "note": "At depth 1 m, solve for the rate."
+  }
+]

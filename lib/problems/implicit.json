@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-implicit-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "implicit",
+    "title": "Implicit differentiation",
+    "prompt": "Find dy/dx by differentiating implicitly.",
+    "math": "x^2+y^2=25",
+    "answer": "\\frac{dy}{dx}=-\\frac xy\\quad(y\\ne0)",
+    "note": "2x + 2yy′ = 0; isolate y′.",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "steps": [
+      {
+        "title": "Differentiate both sides",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "\\frac{d}{dx}(x^2)+\\frac{d}{dx}(y^2)=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "2x + 2yy′ = 0; isolate y′.",
+        "math": "2x+2yy'=0\\Rightarrow2yy'=-2x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "\\frac{dy}{dx}=-\\frac xy\\quad(y\\ne0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "implicit",
+    "title": "Implicit differentiation",
+    "prompt": "Find dy/dx by differentiating implicitly.",
+    "math": "x^2+xy+y^2=7",
+    "answer": "\\frac{dy}{dx}=-\\frac{2x+y}{x+2y}",
+    "note": "Use (xy)′ = y + xy′; collect y′ terms. Requires x + 2y ≠ 0.",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "steps": [
+      {
+        "title": "Differentiate both sides",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "2x+(y+xy')+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use (xy)′ = y + xy′; collect y′ terms. Requires x + 2y ≠ 0.",
+        "math": "(x+2y)y'=-(2x+y)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "\\frac{dy}{dx}=-\\frac{2x+y}{x+2y}"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "implicit",
+    "title": "Implicit differentiation",
+    "prompt": "Find dy/dx by differentiating implicitly.",
+    "math": "e^{xy}+x^2-y=0",
+    "answer": "\\frac{dy}{dx}=-\\frac{ye^{xy}+2x}{xe^{xy}-1}",
+    "note": "Differentiate exp(xy) as exp(xy)(y + xy′). Requires x exp(xy) − 1 ≠ 0.",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "steps": [
+      {
+        "title": "Differentiate both sides",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "e^{xy}(y+xy')+2x-y'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate exp(xy) as exp(xy)(y + xy′). Requires x exp(xy) − 1 ≠ 0.",
+        "math": "(xe^{xy}-1)y'=-(ye^{xy}+2x)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "\\frac{dy}{dx}=-\\frac{ye^{xy}+2x}{xe^{xy}-1}"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "implicit",
+    "title": "Implicit differentiation · practice 2",
+    "prompt": "Find dy/dx by implicit differentiation.",
+    "math": "x^2+y^2=25",
+    "answer": "y'=-x/y\\quad(y\\ne0)",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "note": "Each differentiated y² contributes 2yy′.",
+    "steps": [
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "2x+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Each differentiated y² contributes 2yy′.",
+        "math": "2yy'=-2x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The formula requires y ≠ 0.",
+        "math": "y'=-x/y\\quad(y\\ne0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "implicit",
+    "title": "Implicit differentiation · practice 2",
+    "prompt": "Find dy/dx by implicit differentiation.",
+    "math": "2x^2+y^2=25",
+    "answer": "y'=-2x/y\\quad(y\\ne0)",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "note": "Keep the coefficient on x² and apply the chain rule to y².",
+    "steps": [
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "4x+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the coefficient on x² and apply the chain rule to y².",
+        "math": "2yy'=-4x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The formula requires y ≠ 0.",
+        "math": "y'=-2x/y\\quad(y\\ne0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "implicit",
+    "title": "Implicit differentiation · practice 2",
+    "prompt": "Find dy/dx by implicit differentiation.",
+    "math": "x^2+3xy+y^2=25",
+    "answer": "y'=-\\frac{2x+3y}{3x+2y}",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "note": "The xy term needs the product rule; then collect all y′ terms.",
+    "steps": [
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "2x+3(y+xy')+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The xy term needs the product rule; then collect all y′ terms.",
+        "math": "(3x+2y)y'=-(2x+3y)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Require 3x + 2y ≠ 0.",
+        "math": "y'=-\\frac{2x+3y}{3x+2y}"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "implicit",
+    "title": "Implicit differentiation · practice 3",
+    "prompt": "Find dy/dx by implicit differentiation.",
+    "math": "x^2+y^2=36",
+    "answer": "y'=-x/y\\quad(y\\ne0)",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "note": "Each differentiated y² contributes 2yy′.",
+    "steps": [
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "2x+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Each differentiated y² contributes 2yy′.",
+        "math": "2yy'=-2x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The formula requires y ≠ 0.",
+        "math": "y'=-x/y\\quad(y\\ne0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "implicit",
+    "title": "Implicit differentiation · practice 3",
+    "prompt": "Find dy/dx by implicit differentiation.",
+    "math": "3x^2+y^2=36",
+    "answer": "y'=-3x/y\\quad(y\\ne0)",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "note": "Keep the coefficient on x² and apply the chain rule to y².",
+    "steps": [
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "6x+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the coefficient on x² and apply the chain rule to y².",
+        "math": "2yy'=-6x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "The formula requires y ≠ 0.",
+        "math": "y'=-3x/y\\quad(y\\ne0)"
+      }
+    ]
+  },
+  {
+    "id": "diff-implicit-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "implicit",
+    "title": "Implicit differentiation · practice 3",
+    "prompt": "Find dy/dx by implicit differentiation.",
+    "math": "x^2+4xy+y^2=36",
+    "answer": "y'=-\\frac{2x+4y}{4x+2y}",
+    "hint": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+    "note": "The xy term needs the product rule; then collect all y′ terms.",
+    "steps": [
+      {
+        "title": "Differentiate the constraint",
+        "explanation": "Treat y as a function of x. Differentiated y terms need a y′ factor. Requires Fᵧ ≠ 0.",
+        "math": "2x+4(y+xy')+2yy'=0"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "The xy term needs the product rule; then collect all y′ terms.",
+        "math": "(4x+2y)y'=-(2x+4y)"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Require 4x + 2y ≠ 0.",
+        "math": "y'=-\\frac{2x+4y}{4x+2y}"
+      }
+    ]
+  }
+]

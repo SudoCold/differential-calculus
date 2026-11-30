@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diff-linearity-easy",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3x^2-4x+5",
+    "answer": "f'(x)=6x-4",
+    "note": "Differentiate each term: 6x − 4 + 0.",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "f'=3(x^2)'-4(x)'+(5)'"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate each term: 6x − 4 + 0.",
+        "math": "f'=3(2x)-4(1)+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=6x-4"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-medium",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2x^5-3x^{-2}+4\\sqrt{x}",
+    "answer": "f'(x)=10x^4+6x^{-3}+2x^{-1/2}",
+    "note": "Keep the coefficients and differentiate each power; x > 0.",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "f=2x^5-3x^{-2}+4x^{1/2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the coefficients and differentiate each power; x > 0.",
+        "math": "f'=2(5)x^4-3(-2)x^{-3}+4(1/2)x^{-1/2}"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=10x^4+6x^{-3}+2x^{-1/2}"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-hard",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3\\sin(2x)-2e^{x^2}+5\\ln x",
+    "answer": "f'(x)=6\\cos(2x)-4xe^{x^2}+\\frac5x",
+    "note": "Use linearity and the chain rule; x > 0.",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "steps": [
+      {
+        "title": "Identify the pieces",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "(\\sin2x)'=2\\cos2x,\\quad(e^{x^2})'=2xe^{x^2}"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Use linearity and the chain rule; x > 0.",
+        "math": "f'=3(2\\cos2x)-2(2xe^{x^2})+5/x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Retain the domain restrictions from the original function and any nonzero denominators.",
+        "math": "f'(x)=6\\cos(2x)-4xe^{x^2}+\\frac5x"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-easy-practice-2",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2x^3-1x+2",
+    "answer": "f'(x)=6x^2-1",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "note": "Differentiate each term without changing its coefficient.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "f'=2(x^3)'-1(x)'+(2)'"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate each term without changing its coefficient.",
+        "math": "f'=2(3x^2)-1(1)+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real numbers.",
+        "math": "f'(x)=6x^2-1"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-medium-practice-2",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2\\sin x+1\\cos x+5e^x",
+    "answer": "f'(x)=2\\cos x-1\\sin x+5e^x",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "note": "Keep the minus sign from differentiating cosine.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x,\\quad(e^x)'=e^x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the minus sign from differentiating cosine.",
+        "math": "f'=2(\\cos x)+1(-\\sin x)+5e^x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; the derivative exists for every real x.",
+        "math": "f'(x)=2\\cos x-1\\sin x+5e^x"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-hard-practice-2",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple · practice 2",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=2\\ln(1+x^2)-1\\cos(2x)+5e^{-x}",
+    "answer": "f'(x)=\\frac{4x}{1+x^2}+2\\sin(2x)-5e^{-x}",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "note": "Differentiate the three terms using linearity and the chain rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "(\\ln(1+x^2))'=\\frac{2x}{1+x^2},\\quad(\\cos(2x))'=-2\\sin(2x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the three terms using linearity and the chain rule.",
+        "math": "f'=2\\frac{2x}{1+x^2}-1[-2\\sin(2x)]+5[-e^{-x}]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Since 1 + x² > 0, all real x are allowed.",
+        "math": "f'(x)=\\frac{4x}{1+x^2}+2\\sin(2x)-5e^{-x}"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-easy-practice-3",
+    "topic": "differentiation",
+    "difficulty": "easy",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3x^3-2x+3",
+    "answer": "f'(x)=9x^2-2",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "note": "Differentiate each term without changing its coefficient.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "f'=3(x^3)'-2(x)'+(3)'"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate each term without changing its coefficient.",
+        "math": "f'=3(3x^2)-2(1)+0"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Defined on all real numbers.",
+        "math": "f'(x)=9x^2-2"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-medium-practice-3",
+    "topic": "differentiation",
+    "difficulty": "medium",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3\\sin x+2\\cos x+6e^x",
+    "answer": "f'(x)=3\\cos x-2\\sin x+6e^x",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "note": "Keep the minus sign from differentiating cosine.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x,\\quad(e^x)'=e^x"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Keep the minus sign from differentiating cosine.",
+        "math": "f'=3(\\cos x)+2(-\\sin x)+6e^x"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Use radians; the derivative exists for every real x.",
+        "math": "f'(x)=3\\cos x-2\\sin x+6e^x"
+      }
+    ]
+  },
+  {
+    "id": "diff-linearity-hard-practice-3",
+    "topic": "differentiation",
+    "difficulty": "hard",
+    "rule": "linearity",
+    "title": "Sum, difference & constant multiple · practice 3",
+    "prompt": "Find the derivative with respect to x.",
+    "math": "f(x)=3\\ln(1+x^2)-2\\cos(3x)+6e^{-x}",
+    "answer": "f'(x)=\\frac{6x}{1+x^2}+6\\sin(3x)-6e^{-x}",
+    "hint": "Differentiate each term separately and keep its constant coefficient.",
+    "note": "Differentiate the three terms using linearity and the chain rule.",
+    "steps": [
+      {
+        "title": "Set up the rule",
+        "explanation": "Differentiate each term separately and keep its constant coefficient.",
+        "math": "(\\ln(1+x^2))'=\\frac{2x}{1+x^2},\\quad(\\cos(3x))'=-3\\sin(3x)"
+      },
+      {
+        "title": "Differentiate and substitute",
+        "explanation": "Differentiate the three terms using linearity and the chain rule.",
+        "math": "f'=3\\frac{2x}{1+x^2}-2[-3\\sin(3x)]+6[-e^{-x}]"
+      },
+      {
+        "title": "Simplify and state the result",
+        "explanation": "Since 1 + x² > 0, all real x are allowed.",
+        "math": "f'(x)=\\frac{6x}{1+x^2}+6\\sin(3x)-6e^{-x}"
+      }
+    ]
+  }
+]
