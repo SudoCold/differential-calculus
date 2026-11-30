@@ -1,0 +1,7 @@
+.git
+.env*
+.local
+test-results
+playwright-report
+tests
+*.tsbuildinfo
