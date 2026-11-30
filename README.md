@@ -1,5 +1,7 @@
 # Calculus Lab
 
+**Live website: [Open Calculus Lab](https://differential-calculus-nu.vercel.app)**
+
 A responsive differential calculus practice website built with Next.js, React, TypeScript, and KaTeX.
 
 ## Practice
